@@ -794,6 +794,60 @@ CAT_SLUG = {
     "خدمات مكافحة الحشرات والتعقيم": "pest-control",
 }
 
+SERVICE_SLUG = {
+    "تشطيب شقق": "apartment-finishing",
+    "تشطيب فلل": "villa-finishing",
+    "ديكورات وتصميم داخلي": "interior-design",
+    "دريسينج روم": "dressing-room",
+    "تفصيل مطابخ": "custom-kitchens",
+    "نجار": "carpenter",
+    "سباك": "plumber",
+    "كهربائي": "electrician",
+    "نقاش": "painter",
+    "جبساتي": "gypsum",
+    "تشطيب شاليهات": "chalet-finishing",
+    "تشطيب فلل ساحلية": "coastal-villa-finishing",
+    "ديكورات وتصميم داخلي ساحلي": "coastal-interior-design",
+    "فرش وتجهيز شاليهات للإيجار": "chalet-furnishing",
+    "صيانة منازل وفلل": "home-villa-maintenance",
+    "تنظيف منازل وفلل": "home-villa-cleaning",
+    "كشف تسربات وعزل": "leak-detection-insulation",
+    "مكافحة الحشرات": "pest-control-homes",
+    "كشف تسربات": "leak-detection",
+    "عزل أسطح": "roof-insulation",
+    "صيانة التكييف": "ac-maintenance",
+    "تنظيف وتعقيم": "cleaning-disinfection",
+    "سباكة وصيانة عامة": "plumbing-general-maintenance",
+    "نصائح العناية بالمنزل": "home-care-tips",
+    "فحص تسربات المياه": "leak-inspection",
+    "الصيانة الدورية": "preventive-maintenance",
+}
+
+GOV_SLUG = {
+    "القاهرة": ("cairo", "Cairo"),
+    "الجيزة": ("giza", "Giza"),
+    "الإسكندرية": ("alexandria", "Alexandria"),
+    "أسوان": ("aswan", "Aswan"),
+    "أسيوط": ("assiut", "Assiut"),
+    "الأقصر": ("luxor", "Luxor"),
+    "الإسماعيلية": ("ismailia", "Ismailia"),
+    "البحر الأحمر": ("red-sea", "Red Sea"),
+    "الدقهلية": ("dakahlia", "Dakahlia"),
+    "السويس": ("suez", "Suez"),
+    "الشرقية": ("sharqia", "Sharqia"),
+    "الغربية": ("gharbia", "Gharbia"),
+    "القليوبية": ("qalyubia", "Qalyubia"),
+    "المنيا": ("minya", "Minya"),
+    "بني سويف": ("beni-suef", "Beni Suef"),
+    "بورسعيد": ("port-said", "Port Said"),
+    "دمياط": ("damietta", "Damietta"),
+    "سوهاج": ("sohag", "Sohag"),
+    "قنا": ("qena", "Qena"),
+    "كفر الشيخ": ("kafr-el-sheikh", "Kafr El Sheikh"),
+    "مطروح": ("matrouh", "Matrouh"),
+    "مطروح والبحيرة": ("matrouh-beheira", "Matrouh and Beheira"),
+}
+
 
 def city_info(name: str) -> dict:
     if name in CITIES:
