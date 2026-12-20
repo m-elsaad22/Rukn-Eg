@@ -1,0 +1,5208 @@
+{
+  "terms": {
+    "category:ac-maintenance-en": 999,
+    "category:apartment-finishing-en": 951,
+    "category:carpenter-en": 923,
+    "category:chalet-finishing-en": 903,
+    "category:chalet-furnishing-en": 919,
+    "category:cleaning-en": 703,
+    "category:coastal-finishing-en": 663,
+    "category:coastal-finishing-in-ain-sokhna-en": 1039,
+    "category:coastal-finishing-in-hurghada-red-sea-en": 1031,
+    "category:coastal-finishing-in-matrouh-en": 1023,
+    "category:coastal-finishing-in-matrouh-beheira-en": 1015,
+    "category:coastal-finishing-in-new-alamein-en": 1019,
+    "category:coastal-finishing-in-north-coast-en": 1011,
+    "category:coastal-finishing-in-ras-el-hekma-en": 1027,
+    "category:coastal-finishing-in-red-sea-en": 1035,
+    "category:coastal-finishing-in-suez-en": 1043,
+    "category:coastal-interior-design-en": 911,
+    "category:coastal-villa-finishing-en": 907,
+    "category:coastal-custom-kitchens-en": 915,
+    "category:custom-kitchens-en": 963,
+    "category:dressing-room-en": 967,
+    "category:electrician-en": 931,
+    "category:finishing-decor-en": 499,
+    "category:gypsum-en": 939,
+    "category:home-villa-cleaning-en": 971,
+    "category:home-villa-maintenance-en": 943,
+    "category:home-care-tips-en": 987,
+    "category:cleaning-disinfection-en": 995,
+    "category:interior-design-en": 959,
+    "category:leak-detection-en": 1007,
+    "category:leaks-insulation-en": 713,
+    "category:leak-detection-insulation-en": 947,
+    "category:maintenance-en": 707,
+    "category:painter-en": 935,
+    "category:pest-control-homes-en": 975,
+    "category:pest-control-en": 719,
+    "category:plumber-en": 927,
+    "category:plumbing-general-maintenance-en": 991,
+    "category:preventive-maintenance-en": 979,
+    "category:roof-insulation-en": 1003,
+    "category:craftsmen-en": 659,
+    "category:craftsmen-in-6th-of-october-en": 1196,
+    "category:craftsmen-in-alexandria-en": 1111,
+    "category:craftsmen-in-assiut-en": 1167,
+    "category:craftsmen-in-aswan-en": 1183,
+    "category:craftsmen-in-badr-en": 1071,
+    "category:craftsmen-in-banha-en": 1139,
+    "category:craftsmen-in-beni-suef-en": 1159,
+    "category:craftsmen-in-cairo-en": 1051,
+    "category:craftsmen-in-dakahlia-en": 1091,
+    "category:craftsmen-in-damietta-en": 1103,
+    "category:craftsmen-in-mahalla-en": 1143,
+    "category:craftsmen-in-fifth-settlement-en": 1187,
+    "category:craftsmen-in-gharbia-en": 1123,
+    "category:craftsmen-in-giza-en": 1079,
+    "category:craftsmen-in-hadayek-october-en": 1083,
+    "category:craftsmen-in-ismailia-en": 1147,
+    "category:craftsmen-in-kafr-el-sheikh-en": 1135,
+    "category:craftsmen-in-luxor-en": 1179,
+    "category:craftsmen-in-mansoura-en": 1087,
+    "category:craftsmen-in-minya-en": 1163,
+    "category:craftsmen-in-mokattam-en": 1059,
+    "category:craftsmen-in-nasr-city-en": 1055,
+    "category:craftsmen-in-new-borg-el-arab-en": 1115,
+    "category:craftsmen-in-new-damietta-en": 1099,
+    "category:craftsmen-in-new-mansoura-en": 1095,
+    "category:craftsmen-in-new-october-en": 1075,
+    "category:craftsmen-in-obour-en": 1063,
+    "category:craftsmen-in-port-said-en": 1151,
+    "category:craftsmen-in-qalyubia-en": 1067,
+    "category:craftsmen-in-qena-en": 1175,
+    "category:craftsmen-in-sharqia-en": 1131,
+    "category:craftsmen-in-sheikh-zayed-en": 1192,
+    "category:craftsmen-in-smouha-en": 1107,
+    "category:craftsmen-in-sohag-en": 1171,
+    "category:craftsmen-in-suez-en": 1155,
+    "category:craftsmen-in-tanta-en": 1119,
+    "category:craftsmen-in-zagazig-en": 1127,
+    "category:craftsmen-in-zamalek-en": 1047,
+    "category:uncategorized": 1,
+    "category:villa-finishing-en": 955,
+    "category:leak-inspection-en": 983,
+    "category:preventive-maintenance": 977,
+    "category:chalet-finishing": 901,
+    "category:apartment-finishing": 949,
+    "category:villa-finishing": 953,
+    "category:coastal-villa-finishing": 905,
+    "category:coastal-custom-kitchens": 913,
+    "category:custom-kitchens": 961,
+    "category:clean": 746,
+    "category:home-villa-cleaning": 969,
+    "category:cleaning-disinfection": 993,
+    "category:gypsum": 937,
+    "category:finishing-decor": 233,
+    "category:coastal-finishing": 234,
+    "category:coastal-finishing-in-red-sea": 1033,
+    "category:coastal-finishing-in-north-coast": 1009,
+    "category:coastal-finishing-in-suez": 1041,
+    "category:coastal-finishing-in-new-alamein": 1017,
+    "category:coastal-finishing-in-ain-sokhna": 1037,
+    "category:coastal-finishing-in-hurghada-red-sea": 1029,
+    "category:coastal-finishing-in-ras-el-hekma": 1025,
+    "category:coastal-finishing-in-matrouh": 1021,
+    "category:coastal-finishing-in-matrouh-beheira": 1013,
+    "category:finishing-decor-in-cairo": 1200,
+    "category:cleaning": 237,
+    "category:craftsmen": 235,
+    "category:craftsmen-in-6th-of-october": 1194,
+    "category:craftsmen-in-aswan": 1181,
+    "category:craftsmen-in-assiut": 1165,
+    "category:craftsmen-in-new-october": 1073,
+    "category:craftsmen-in-luxor": 1177,
+    "category:craftsmen-in-alexandria": 1109,
+    "category:craftsmen-in-ismailia": 1145,
+    "category:craftsmen-in-fifth-settlement": 1185,
+    "category:craftsmen-in-giza": 1077,
+    "category:craftsmen-in-dakahlia": 1089,
+    "category:craftsmen-in-zagazig": 1125,
+    "category:craftsmen-in-zamalek": 1045,
+    "category:craftsmen-in-suez": 1153,
+    "category:craftsmen-in-sharqia": 1129,
+    "category:craftsmen-in-sheikh-zayed": 1189,
+    "category:craftsmen-in-new-capital": 1198,
+    "category:craftsmen-in-obour": 1061,
+    "category:craftsmen-in-gharbia": 1121,
+    "category:craftsmen-in-cairo": 1049,
+    "category:craftsmen-in-qalyubia": 1065,
+    "category:craftsmen-in-mahalla": 1141,
+    "category:craftsmen-in-mokattam": 1057,
+    "category:craftsmen-in-mansoura": 1085,
+    "category:craftsmen-in-new-mansoura": 1093,
+    "category:craftsmen-in-minya": 1161,
+    "category:craftsmen-in-badr": 1069,
+    "category:craftsmen-in-new-borg-el-arab": 1113,
+    "category:craftsmen-in-banha": 1137,
+    "category:craftsmen-in-beni-suef": 1157,
+    "category:craftsmen-in-port-said": 1149,
+    "category:craftsmen-in-hadayek-october": 1081,
+    "category:craftsmen-in-damietta": 1101,
+    "category:craftsmen-in-new-damietta": 1097,
+    "category:craftsmen-in-smouha": 1105,
+    "category:craftsmen-in-sohag": 1169,
+    "category:craftsmen-in-tanta": 1117,
+    "category:craftsmen-in-qena": 1173,
+    "category:craftsmen-in-kafr-el-sheikh": 1133,
+    "category:craftsmen-in-nasr-city": 1053,
+    "category:maintenance": 236,
+    "category:leaks-insulation": 238,
+    "category:pest-control": 239,
+    "category:dressing-room": 965,
+    "category:interior-design": 957,
+    "category:coastal-interior-design": 909,
+    "category:plumber": 925,
+    "category:plumbing-general-maintenance": 989,
+    "category:maint": 744,
+    "category:ac-maintenance": 997,
+    "category:home-villa-maintenance": 941,
+    "category:insul": 742,
+    "category:roof-insulation": 1001,
+    "category:%d8%ba%d9%8a%d8%b1-%d9%85%d8%b5%d9%86%d9%81-en": 252,
+    "category:leak-inspection": 981,
+    "category:chalet-furnishing": 917,
+    "category:leak": 740,
+    "category:leak-detection": 1005,
+    "category:leak-detection-insulation": 945,
+    "category:electrician": 929,
+    "category:pest-control-homes": 973,
+    "category:carpenter": 921,
+    "category:home-care-tips": 985,
+    "category:painter": 933,
+    "cities:6th-of-october": 89,
+    "cities:6th-of-october-en": 501,
+    "cities:ain-sokhna-en": 665,
+    "cities:rehab-en": 511,
+    "cities:alexandria-en": 1549,
+    "cities:assiut-en": 515,
+    "cities:aswan-en": 519,
+    "cities:badr-en": 523,
+    "cities:banha-en": 527,
+    "cities:beni-suef-en": 531,
+    "cities:cairo-en": 1537,
+    "cities:dakahlia-en": 1546,
+    "cities:damietta-en": 535,
+    "cities:mahalla-en": 539,
+    "cities:fifth-settlement-en": 543,
+    "cities:gharbia-en": 1552,
+    "cities:giza-en": 1543,
+    "cities:hadayek-october-en": 547,
+    "cities:heliopolis-en": 551,
+    "cities:hurghada-red-sea-en": 671,
+    "cities:ismailia-en": 555,
+    "cities:kafr-el-sheikh-en": 559,
+    "cities:luxor-en": 563,
+    "cities:maadi-en": 567,
+    "cities:madinaty-en": 571,
+    "cities:mansoura-en": 575,
+    "cities:matrouh-en": 1531,
+    "cities:matrouh-beheira-en": 1528,
+    "cities:minya-en": 579,
+    "cities:mokattam-en": 583,
+    "cities:mostakbal-city-en": 587,
+    "cities:nasr-city-en": 591,
+    "cities:new-capital-en": 595,
+    "cities:new-alamein-en": 675,
+    "cities:new-borg-el-arab-en": 599,
+    "cities:new-damietta-en": 603,
+    "cities:new-mansoura-en": 607,
+    "cities:new-october-en": 611,
+    "cities:north-coast-en": 679,
+    "cities:obour-en": 615,
+    "cities:port-said-en": 619,
+    "cities:qalyubia-en": 1540,
+    "cities:qena-en": 623,
+    "cities:ras-el-hekma-en": 683,
+    "cities:red-sea-en": 1534,
+    "cities:sharqia-en": 1555,
+    "cities:sheikh-zayed-en": 627,
+    "cities:shorouk-en": 631,
+    "cities:smouha-en": 635,
+    "cities:sohag-en": 639,
+    "cities:suez-en": 643,
+    "cities:tanta-en": 647,
+    "cities:zagazig-en": 651,
+    "cities:zamalek-en": 655,
+    "cities:aswan": 84,
+    "cities:assiut": 76,
+    "cities:new-october": 40,
+    "cities:luxor": 82,
+    "cities:alexandria": 889,
+    "cities:ismailia": 66,
+    "cities:red-sea": 869,
+    "cities:fifth-settlement": 3,
+    "cities:giza": 881,
+    "cities:dakahlia": 885,
+    "cities:rehab": 95,
+    "cities:zagazig": 56,
+    "cities:zamalek": 23,
+    "cities:north-coast": 5,
+    "cities:suez": 70,
+    "cities:sharqia": 897,
+    "cities:shorouk": 99,
+    "cities:sheikh-zayed": 87,
+    "cities:new-capital": 91,
+    "cities:obour": 36,
+    "cities:new-alamein": 17,
+    "cities:ain-sokhna": 218,
+    "cities:gharbia": 893,
+    "cities:hurghada-red-sea": 217,
+    "cities:cairo": 873,
+    "cities:qalyubia": 877,
+    "cities:mahalla": 64,
+    "cities:maadi": 101,
+    "cities:mokattam": 34,
+    "cities:mansoura": 44,
+    "cities:new-mansoura": 46,
+    "cities:minya": 74,
+    "cities:badr": 38,
+    "cities:new-borg-el-arab": 52,
+    "cities:banha": 62,
+    "cities:beni-suef": 72,
+    "cities:port-said": 68,
+    "cities:hadayek-october": 42,
+    "cities:damietta": 58,
+    "cities:new-damietta": 48,
+    "cities:egypt": 19,
+    "cities:egypt-en": 127,
+    "cities:ras-el-hekma": 216,
+    "cities:smouha": 50,
+    "cities:sohag": 78,
+    "cities:tanta": 54,
+    "cities:qena": 80,
+    "cities:kafr-el-sheikh": 60,
+    "cities:nasr-city": 32,
+    "cities:madinaty": 93,
+    "cities:mostakbal-city": 97,
+    "cities:heliopolis": 103,
+    "cities:matrouh": 865,
+    "cities:matrouh-beheira": 861,
+    "cities:egypt-nationwide": 1202,
+    "cities:egypt-nationwide-en": 1586,
+    "category:craftsmen-in-new-capital-en": 1206,
+    "category:craftsmen-in-madinaty": 1208,
+    "category:craftsmen-in-madinaty-en": 1210,
+    "category:craftsmen-in-rehab": 1212,
+    "category:craftsmen-in-rehab-en": 1214,
+    "category:craftsmen-in-mostakbal-city": 1216,
+    "category:craftsmen-in-mostakbal-city-en": 1218,
+    "category:craftsmen-in-shorouk": 1220,
+    "category:craftsmen-in-shorouk-en": 1222,
+    "category:craftsmen-in-maadi": 1224,
+    "category:craftsmen-in-maadi-en": 1226,
+    "category:craftsmen-in-heliopolis": 1228,
+    "category:craftsmen-in-heliopolis-en": 1230,
+    "category:maintenance-in-fifth-settlement": 1232,
+    "category:maintenance-in-fifth-settlement-en": 1234,
+    "category:maintenance-in-cairo": 1236,
+    "category:maintenance-in-cairo-en": 1238,
+    "category:maintenance-in-sheikh-zayed": 1240,
+    "category:maintenance-in-sheikh-zayed-en": 1242,
+    "category:maintenance-in-giza": 1244,
+    "category:maintenance-in-giza-en": 1246,
+    "category:maintenance-in-6th-of-october": 1248,
+    "category:maintenance-in-6th-of-october-en": 1250,
+    "category:maintenance-in-new-capital": 1252,
+    "category:maintenance-in-new-capital-en": 1254,
+    "category:maintenance-in-madinaty": 1256,
+    "category:maintenance-in-madinaty-en": 1258,
+    "category:leaks-insulation-in-fifth-settlement": 1260,
+    "category:leaks-insulation-in-fifth-settlement-en": 1262,
+    "category:leaks-insulation-in-cairo": 1264,
+    "category:leaks-insulation-in-cairo-en": 1266,
+    "category:leaks-insulation-in-sheikh-zayed": 1268,
+    "category:leaks-insulation-in-sheikh-zayed-en": 1270,
+    "category:leaks-insulation-in-giza": 1272,
+    "category:leaks-insulation-in-giza-en": 1274,
+    "category:leaks-insulation-in-6th-of-october": 1276,
+    "category:leaks-insulation-in-6th-of-october-en": 1278,
+    "category:finishing-decor-in-fifth-settlement": 1280,
+    "category:finishing-decor-in-fifth-settlement-en": 1282,
+    "category:finishing-decor-in-cairo-en": 1284,
+    "category:finishing-decor-in-sheikh-zayed": 1286,
+    "category:finishing-decor-in-sheikh-zayed-en": 1288,
+    "category:finishing-decor-in-giza": 1290,
+    "category:finishing-decor-in-giza-en": 1292,
+    "category:finishing-decor-in-6th-of-october": 1294,
+    "category:finishing-decor-in-6th-of-october-en": 1296,
+    "category:finishing-decor-in-new-capital": 1298,
+    "category:finishing-decor-in-new-capital-en": 1300,
+    "category:finishing-decor-in-madinaty": 1302,
+    "category:finishing-decor-in-madinaty-en": 1304,
+    "category:finishing-decor-in-rehab": 1306,
+    "category:finishing-decor-in-rehab-en": 1308,
+    "category:finishing-decor-in-mostakbal-city": 1310,
+    "category:finishing-decor-in-mostakbal-city-en": 1312,
+    "category:finishing-decor-in-shorouk": 1314,
+    "category:finishing-decor-in-shorouk-en": 1316,
+    "category:finishing-decor-in-maadi": 1318,
+    "category:finishing-decor-in-maadi-en": 1320,
+    "category:finishing-decor-in-heliopolis": 1322,
+    "category:finishing-decor-in-heliopolis-en": 1324,
+    "category:cleaning-in-fifth-settlement": 1326,
+    "category:cleaning-in-fifth-settlement-en": 1328,
+    "category:cleaning-in-cairo": 1330,
+    "category:cleaning-in-cairo-en": 1332,
+    "category:cleaning-in-sheikh-zayed": 1334,
+    "category:cleaning-in-sheikh-zayed-en": 1336,
+    "category:cleaning-in-giza": 1338,
+    "category:cleaning-in-giza-en": 1340,
+    "category:cleaning-in-6th-of-october": 1342,
+    "category:cleaning-in-6th-of-october-en": 1344,
+    "category:cleaning-in-new-capital": 1346,
+    "category:cleaning-in-new-capital-en": 1348,
+    "category:cleaning-in-madinaty": 1350,
+    "category:cleaning-in-madinaty-en": 1352,
+    "category:pest-control-in-fifth-settlement": 1354,
+    "category:pest-control-in-fifth-settlement-en": 1356,
+    "category:pest-control-in-cairo": 1358,
+    "category:pest-control-in-cairo-en": 1360,
+    "category:pest-control-in-sheikh-zayed": 1362,
+    "category:pest-control-in-sheikh-zayed-en": 1364,
+    "category:pest-control-in-giza": 1366,
+    "category:pest-control-in-giza-en": 1368,
+    "category:pest-control-in-6th-of-october": 1370,
+    "category:pest-control-in-6th-of-october-en": 1372,
+    "category:finishing-decor-in-zamalek": 1374,
+    "category:finishing-decor-in-zamalek-en": 1376,
+    "category:finishing-decor-in-nasr-city": 1378,
+    "category:finishing-decor-in-nasr-city-en": 1380,
+    "category:finishing-decor-in-mokattam": 1382,
+    "category:finishing-decor-in-mokattam-en": 1384,
+    "category:finishing-decor-in-obour": 1386,
+    "category:finishing-decor-in-obour-en": 1388,
+    "category:finishing-decor-in-qalyubia": 1390,
+    "category:finishing-decor-in-qalyubia-en": 1392,
+    "category:finishing-decor-in-badr": 1394,
+    "category:finishing-decor-in-badr-en": 1396,
+    "category:finishing-decor-in-new-october": 1398,
+    "category:finishing-decor-in-new-october-en": 1400,
+    "category:finishing-decor-in-hadayek-october": 1402,
+    "category:finishing-decor-in-hadayek-october-en": 1404,
+    "category:finishing-decor-in-mansoura": 1406,
+    "category:finishing-decor-in-mansoura-en": 1408,
+    "category:finishing-decor-in-dakahlia": 1410,
+    "category:finishing-decor-in-dakahlia-en": 1412,
+    "category:finishing-decor-in-new-mansoura": 1414,
+    "category:finishing-decor-in-new-mansoura-en": 1416,
+    "category:finishing-decor-in-new-damietta": 1418,
+    "category:finishing-decor-in-new-damietta-en": 1420,
+    "category:finishing-decor-in-damietta": 1422,
+    "category:finishing-decor-in-damietta-en": 1424,
+    "category:finishing-decor-in-smouha": 1426,
+    "category:finishing-decor-in-smouha-en": 1428,
+    "category:finishing-decor-in-alexandria": 1430,
+    "category:finishing-decor-in-alexandria-en": 1432,
+    "category:finishing-decor-in-new-borg-el-arab": 1434,
+    "category:finishing-decor-in-new-borg-el-arab-en": 1436,
+    "category:finishing-decor-in-tanta": 1438,
+    "category:finishing-decor-in-tanta-en": 1440,
+    "category:finishing-decor-in-gharbia": 1442,
+    "category:finishing-decor-in-gharbia-en": 1444,
+    "category:finishing-decor-in-zagazig": 1446,
+    "category:finishing-decor-in-zagazig-en": 1448,
+    "category:finishing-decor-in-sharqia": 1450,
+    "category:finishing-decor-in-sharqia-en": 1452,
+    "category:finishing-decor-in-kafr-el-sheikh": 1454,
+    "category:finishing-decor-in-kafr-el-sheikh-en": 1456,
+    "category:finishing-decor-in-banha": 1458,
+    "category:finishing-decor-in-banha-en": 1460,
+    "category:finishing-decor-in-mahalla": 1462,
+    "category:finishing-decor-in-mahalla-en": 1464,
+    "category:finishing-decor-in-ismailia": 1466,
+    "category:finishing-decor-in-ismailia-en": 1468,
+    "category:finishing-decor-in-port-said": 1470,
+    "category:finishing-decor-in-port-said-en": 1472,
+    "category:finishing-decor-in-suez": 1474,
+    "category:finishing-decor-in-suez-en": 1476,
+    "category:finishing-decor-in-beni-suef": 1478,
+    "category:finishing-decor-in-beni-suef-en": 1480,
+    "category:finishing-decor-in-minya": 1482,
+    "category:finishing-decor-in-minya-en": 1484,
+    "category:finishing-decor-in-assiut": 1486,
+    "category:finishing-decor-in-assiut-en": 1488,
+    "category:finishing-decor-in-sohag": 1490,
+    "category:finishing-decor-in-sohag-en": 1492,
+    "category:finishing-decor-in-qena": 1494,
+    "category:finishing-decor-in-qena-en": 1496,
+    "category:finishing-decor-in-luxor": 1498,
+    "category:finishing-decor-in-luxor-en": 1500,
+    "category:finishing-decor-in-aswan": 1502,
+    "category:finishing-decor-in-aswan-en": 1504,
+    "category:leaks-insulation-in-egypt-nationwide": 1506,
+    "category:leaks-insulation-in-egypt-nationwide-en": 1508,
+    "category:maintenance-in-egypt-nationwide": 1510,
+    "category:maintenance-in-egypt-nationwide-en": 1512,
+    "category:cleaning-in-egypt-nationwide": 1514,
+    "category:cleaning-in-egypt-nationwide-en": 1516,
+    "category:pest-control-in-egypt-nationwide": 1518,
+    "category:pest-control-in-egypt-nationwide-en": 1520,
+    "category:craftsmen-in-egypt-nationwide": 1522,
+    "category:craftsmen-in-egypt-nationwide-en": 1524,
+    "cities:6th-of-october-en-unused": 192,
+    "cities:6th-of-october-en-en": 765,
+    "cities:ain-sokhna-en-unused": 226,
+    "cities:ain-sokhna-en-en": 845,
+    "cities:rehab-en-unused": 198,
+    "cities:rehab-en-en": 767,
+    "cities:alexandria-en-parked": 891,
+    "cities:assiut-en-unused": 178,
+    "cities:assiut-en-en": 769,
+    "cities:aswan-en-unused": 186,
+    "cities:aswan-en-en": 771,
+    "cities:badr-en-unused": 140,
+    "cities:badr-en-en": 773,
+    "cities:banha-en-unused": 164,
+    "cities:banha-en-en": 775,
+    "cities:beni-suef-en-unused": 174,
+    "cities:beni-suef-en-en": 777,
+    "cities:cairo-en-parked": 875,
+    "cities:dakahlia-en-parked": 887,
+    "cities:damietta-en-unused": 160,
+    "cities:damietta-en-en": 779,
+    "cities:egypt-nationwide-en-parked": 1204,
+    "cities:mahalla-en-unused": 166,
+    "cities:mahalla-en-en": 781,
+    "cities:fifth-settlement-en-unused": 188,
+    "cities:fifth-settlement-en-en": 783,
+    "cities:gharbia-en-parked": 895,
+    "cities:giza-en-parked": 883,
+    "cities:hadayek-october-en-unused": 144,
+    "cities:hadayek-october-en-en": 785,
+    "cities:heliopolis-en-unused": 206,
+    "cities:heliopolis-en-en": 787,
+    "cities:hurghada-red-sea-en-unused": 224,
+    "cities:hurghada-red-sea-en-en": 847,
+    "cities:ismailia-en-unused": 168,
+    "cities:ismailia-en-en": 789,
+    "cities:kafr-el-sheikh-en-unused": 162,
+    "cities:kafr-el-sheikh-en-en": 791,
+    "cities:luxor-en-unused": 184,
+    "cities:luxor-en-en": 793,
+    "cities:maadi-en-unused": 204,
+    "cities:maadi-en-en": 795,
+    "cities:madinaty-en-unused": 196,
+    "cities:madinaty-en-en": 797,
+    "cities:mansoura-en-unused": 146,
+    "cities:mansoura-en-en": 799,
+    "cities:matrouh-en-parked": 867,
+    "cities:matrouh-beheira-en-parked": 863,
+    "cities:minya-en-unused": 176,
+    "cities:minya-en-en": 801,
+    "cities:mokattam-en-unused": 136,
+    "cities:mokattam-en-en": 803,
+    "cities:mostakbal-city-en-unused": 200,
+    "cities:mostakbal-city-en-en": 805,
+    "cities:nasr-city-en-unused": 134,
+    "cities:nasr-city-en-en": 807,
+    "cities:new-capital-en-unused": 194,
+    "cities:new-capital-en-en": 809,
+    "cities:new-alamein-en-unused": 125,
+    "cities:new-alamein-en-en": 849,
+    "cities:new-borg-el-arab-en-unused": 154,
+    "cities:new-borg-el-arab-en-en": 811,
+    "cities:new-damietta-en-unused": 150,
+    "cities:new-damietta-en-en": 813,
+    "cities:new-mansoura-en-unused": 148,
+    "cities:new-mansoura-en-en": 815,
+    "cities:new-october-en-unused": 142,
+    "cities:new-october-en-en": 817,
+    "cities:north-coast-en-unused": 119,
+    "cities:north-coast-en-en": 759,
+    "cities:obour-en-unused": 138,
+    "cities:obour-en-en": 819,
+    "cities:port-said-en-unused": 170,
+    "cities:port-said-en-en": 821,
+    "cities:qalyubia-en-parked": 879,
+    "cities:qena-en-unused": 182,
+    "cities:qena-en-en": 823,
+    "cities:ras-el-hekma-en-unused": 222,
+    "cities:ras-el-hekma-en-en": 851,
+    "cities:red-sea-en-parked": 871,
+    "cities:sharqia-en-parked": 899,
+    "cities:sheikh-zayed-en-unused": 190,
+    "cities:sheikh-zayed-en-en": 825,
+    "cities:shorouk-en-unused": 202,
+    "cities:shorouk-en-en": 827,
+    "cities:smouha-en-unused": 152,
+    "cities:smouha-en-en": 829,
+    "cities:sohag-en-unused": 180,
+    "cities:sohag-en-en": 831,
+    "cities:suez-en-unused": 172,
+    "cities:suez-en-en": 833,
+    "cities:tanta-en-unused": 156,
+    "cities:tanta-en-en": 835,
+    "cities:zagazig-en-unused": 158,
+    "cities:zagazig-en-en": 837,
+    "cities:zamalek-en-unused": 128,
+    "cities:zamalek-en-en": 839
+  },
+  "assigned": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553,
+    554,
+    555,
+    556,
+    557,
+    558,
+    559,
+    560,
+    561,
+    562,
+    563,
+    564,
+    565,
+    566,
+    567,
+    568,
+    569,
+    570,
+    571,
+    572,
+    573,
+    574,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    584,
+    585,
+    586,
+    587,
+    588,
+    589,
+    590,
+    591,
+    592,
+    593,
+    594,
+    595,
+    596,
+    597,
+    598,
+    599,
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616,
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637,
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    650,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    674,
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684,
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720,
+    721,
+    722,
+    723,
+    724,
+    725,
+    726,
+    727,
+    728,
+    729,
+    730,
+    731,
+    732,
+    733,
+    734,
+    735,
+    736,
+    737,
+    738,
+    739,
+    740,
+    741,
+    742,
+    743,
+    744,
+    745,
+    746,
+    747,
+    748,
+    749,
+    750,
+    751,
+    752,
+    753,
+    754,
+    755,
+    756,
+    757,
+    758,
+    759,
+    760,
+    761,
+    762,
+    763,
+    764,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770,
+    771,
+    772,
+    773,
+    774,
+    775,
+    776,
+    777,
+    778,
+    779,
+    780,
+    781,
+    782,
+    783,
+    784,
+    785,
+    786,
+    787,
+    788,
+    789,
+    790,
+    791,
+    792,
+    793,
+    794,
+    795,
+    796,
+    797,
+    798,
+    799,
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819,
+    820,
+    821,
+    822,
+    823,
+    824,
+    825,
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    839,
+    840,
+    841,
+    842,
+    843,
+    844,
+    845,
+    846,
+    847,
+    848,
+    849,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    862,
+    863,
+    864,
+    865,
+    866,
+    867,
+    868,
+    869,
+    870,
+    871,
+    872,
+    873,
+    874,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3024,
+    3025,
+    3026,
+    6766,
+    6768,
+    6770,
+    6772,
+    6774,
+    6776,
+    6778,
+    6780,
+    6782
+  ],
+  "slugs": [
+    6766,
+    6768,
+    6770,
+    6772,
+    6774,
+    6776,
+    6778,
+    6780,
+    6782
+  ],
+  "langs": [],
+  "_live": {
+    "category": {
+      "ac-maintenance-en": {
+        "term_id": 999,
+        "name": "AC maintenance",
+        "slug": "ac-maintenance-en",
+        "count": 0,
+        "parent": 707
+      },
+      "apartment-finishing-en": {
+        "term_id": 951,
+        "name": "Apartment finishing",
+        "slug": "apartment-finishing-en",
+        "count": 0,
+        "parent": 499
+      },
+      "carpenter-en": {
+        "term_id": 923,
+        "name": "Carpenter",
+        "slug": "carpenter-en",
+        "count": 0,
+        "parent": 659
+      },
+      "chalet-finishing-en": {
+        "term_id": 903,
+        "name": "Chalet finishing",
+        "slug": "chalet-finishing-en",
+        "count": 0,
+        "parent": 663
+      },
+      "chalet-furnishing-en": {
+        "term_id": 919,
+        "name": "Chalet furnishing for rental",
+        "slug": "chalet-furnishing-en",
+        "count": 0,
+        "parent": 663
+      },
+      "cleaning-en-unused": {
+        "term_id": 244,
+        "name": "Cleaning",
+        "slug": "cleaning-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "cleaning-en": {
+        "term_id": 703,
+        "name": "Cleaning",
+        "slug": "cleaning-en",
+        "count": 318,
+        "parent": 0
+      },
+      "cleaning-en-en": {
+        "term_id": 853,
+        "name": "Cleaning",
+        "slug": "cleaning-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "cleaning-in-6th-of-october-en": {
+        "term_id": 1344,
+        "name": "Cleaning in 6th of October",
+        "slug": "cleaning-in-6th-of-october-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-cairo-en": {
+        "term_id": 1332,
+        "name": "Cleaning in Cairo",
+        "slug": "cleaning-in-cairo-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-egypt-nationwide-en": {
+        "term_id": 1516,
+        "name": "Cleaning in Egypt",
+        "slug": "cleaning-in-egypt-nationwide-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-fifth-settlement-en": {
+        "term_id": 1328,
+        "name": "Cleaning in Fifth Settlement",
+        "slug": "cleaning-in-fifth-settlement-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-giza-en": {
+        "term_id": 1340,
+        "name": "Cleaning in Giza",
+        "slug": "cleaning-in-giza-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-madinaty-en": {
+        "term_id": 1352,
+        "name": "Cleaning in Madinaty",
+        "slug": "cleaning-in-madinaty-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-new-capital-en": {
+        "term_id": 1348,
+        "name": "Cleaning in New Administrative Capital",
+        "slug": "cleaning-in-new-capital-en",
+        "count": 0,
+        "parent": 703
+      },
+      "cleaning-in-sheikh-zayed-en": {
+        "term_id": 1336,
+        "name": "Cleaning in Sheikh Zayed",
+        "slug": "cleaning-in-sheikh-zayed-en",
+        "count": 0,
+        "parent": 703
+      },
+      "coastal-finishing-en-unused": {
+        "term_id": 241,
+        "name": "Coastal finishing and décor",
+        "slug": "coastal-finishing-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "coastal-finishing-en": {
+        "term_id": 663,
+        "name": "Coastal finishing and décor",
+        "slug": "coastal-finishing-en",
+        "count": 5,
+        "parent": 0
+      },
+      "coastal-finishing-en-en": {
+        "term_id": 843,
+        "name": "Coastal finishing and décor",
+        "slug": "coastal-finishing-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "coastal-finishing-in-ain-sokhna-en": {
+        "term_id": 1039,
+        "name": "Coastal finishing and décor in Ain Sokhna",
+        "slug": "coastal-finishing-in-ain-sokhna-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-hurghada-red-sea-en": {
+        "term_id": 1031,
+        "name": "Coastal finishing and décor in Hurghada and the Red Sea",
+        "slug": "coastal-finishing-in-hurghada-red-sea-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-matrouh-en": {
+        "term_id": 1023,
+        "name": "Coastal finishing and décor in Matrouh",
+        "slug": "coastal-finishing-in-matrouh-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-matrouh-beheira-en": {
+        "term_id": 1015,
+        "name": "Coastal finishing and décor in Matrouh and Beheira",
+        "slug": "coastal-finishing-in-matrouh-beheira-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-new-alamein-en": {
+        "term_id": 1019,
+        "name": "Coastal finishing and décor in New Alamein",
+        "slug": "coastal-finishing-in-new-alamein-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-north-coast-en": {
+        "term_id": 1011,
+        "name": "Coastal finishing and décor in North Coast",
+        "slug": "coastal-finishing-in-north-coast-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-ras-el-hekma-en": {
+        "term_id": 1027,
+        "name": "Coastal finishing and décor in Ras El Hekma",
+        "slug": "coastal-finishing-in-ras-el-hekma-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-red-sea-en": {
+        "term_id": 1035,
+        "name": "Coastal finishing and décor in Red Sea",
+        "slug": "coastal-finishing-in-red-sea-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-finishing-in-suez-en": {
+        "term_id": 1043,
+        "name": "Coastal finishing and décor in Suez",
+        "slug": "coastal-finishing-in-suez-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-interior-design-en": {
+        "term_id": 911,
+        "name": "Coastal interior design",
+        "slug": "coastal-interior-design-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-villa-finishing-en": {
+        "term_id": 907,
+        "name": "Coastal villa finishing",
+        "slug": "coastal-villa-finishing-en",
+        "count": 0,
+        "parent": 663
+      },
+      "coastal-custom-kitchens-en": {
+        "term_id": 915,
+        "name": "Custom kitchens",
+        "slug": "coastal-custom-kitchens-en",
+        "count": 0,
+        "parent": 663
+      },
+      "custom-kitchens-en": {
+        "term_id": 963,
+        "name": "Custom kitchens",
+        "slug": "custom-kitchens-en",
+        "count": 0,
+        "parent": 499
+      },
+      "dressing-room-en": {
+        "term_id": 967,
+        "name": "Dressing room",
+        "slug": "dressing-room-en",
+        "count": 0,
+        "parent": 499
+      },
+      "electrician-en": {
+        "term_id": 931,
+        "name": "Electrician",
+        "slug": "electrician-en",
+        "count": 0,
+        "parent": 659
+      },
+      "finishing-decor-en-unused": {
+        "term_id": 240,
+        "name": "Finishing and décor",
+        "slug": "finishing-decor-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "finishing-decor-en": {
+        "term_id": 499,
+        "name": "Finishing and décor",
+        "slug": "finishing-decor-en",
+        "count": 152,
+        "parent": 0
+      },
+      "finishing-decor-en-en": {
+        "term_id": 763,
+        "name": "Finishing and décor",
+        "slug": "finishing-decor-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "finishing-decor-in-6th-of-october-en": {
+        "term_id": 1296,
+        "name": "Finishing and décor in 6th of October",
+        "slug": "finishing-decor-in-6th-of-october-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-rehab-en": {
+        "term_id": 1308,
+        "name": "Finishing and décor in Al Rehab",
+        "slug": "finishing-decor-in-rehab-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-alexandria-en": {
+        "term_id": 1432,
+        "name": "Finishing and décor in Alexandria",
+        "slug": "finishing-decor-in-alexandria-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-assiut-en": {
+        "term_id": 1488,
+        "name": "Finishing and décor in Assiut",
+        "slug": "finishing-decor-in-assiut-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-aswan-en": {
+        "term_id": 1504,
+        "name": "Finishing and décor in Aswan",
+        "slug": "finishing-decor-in-aswan-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-badr-en": {
+        "term_id": 1396,
+        "name": "Finishing and décor in Badr City",
+        "slug": "finishing-decor-in-badr-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-banha-en": {
+        "term_id": 1460,
+        "name": "Finishing and décor in Banha",
+        "slug": "finishing-decor-in-banha-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-beni-suef-en": {
+        "term_id": 1480,
+        "name": "Finishing and décor in Beni Suef",
+        "slug": "finishing-decor-in-beni-suef-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-cairo-en": {
+        "term_id": 1284,
+        "name": "Finishing and décor in Cairo",
+        "slug": "finishing-decor-in-cairo-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-dakahlia-en": {
+        "term_id": 1412,
+        "name": "Finishing and décor in Dakahlia",
+        "slug": "finishing-decor-in-dakahlia-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-damietta-en": {
+        "term_id": 1424,
+        "name": "Finishing and décor in Damietta",
+        "slug": "finishing-decor-in-damietta-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-mahalla-en": {
+        "term_id": 1464,
+        "name": "Finishing and décor in El Mahalla El Kubra",
+        "slug": "finishing-decor-in-mahalla-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-fifth-settlement-en": {
+        "term_id": 1282,
+        "name": "Finishing and décor in Fifth Settlement",
+        "slug": "finishing-decor-in-fifth-settlement-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-gharbia-en": {
+        "term_id": 1444,
+        "name": "Finishing and décor in Gharbia",
+        "slug": "finishing-decor-in-gharbia-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-giza-en": {
+        "term_id": 1292,
+        "name": "Finishing and décor in Giza",
+        "slug": "finishing-decor-in-giza-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-hadayek-october-en": {
+        "term_id": 1404,
+        "name": "Finishing and décor in Hadayek October",
+        "slug": "finishing-decor-in-hadayek-october-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-heliopolis-en": {
+        "term_id": 1324,
+        "name": "Finishing and décor in Heliopolis",
+        "slug": "finishing-decor-in-heliopolis-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-ismailia-en": {
+        "term_id": 1468,
+        "name": "Finishing and décor in Ismailia",
+        "slug": "finishing-decor-in-ismailia-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-kafr-el-sheikh-en": {
+        "term_id": 1456,
+        "name": "Finishing and décor in Kafr El Sheikh",
+        "slug": "finishing-decor-in-kafr-el-sheikh-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-luxor-en": {
+        "term_id": 1500,
+        "name": "Finishing and décor in Luxor",
+        "slug": "finishing-decor-in-luxor-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-maadi-en": {
+        "term_id": 1320,
+        "name": "Finishing and décor in Maadi",
+        "slug": "finishing-decor-in-maadi-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-madinaty-en": {
+        "term_id": 1304,
+        "name": "Finishing and décor in Madinaty",
+        "slug": "finishing-decor-in-madinaty-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-mansoura-en": {
+        "term_id": 1408,
+        "name": "Finishing and décor in Mansoura",
+        "slug": "finishing-decor-in-mansoura-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-minya-en": {
+        "term_id": 1484,
+        "name": "Finishing and décor in Minya",
+        "slug": "finishing-decor-in-minya-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-mokattam-en": {
+        "term_id": 1384,
+        "name": "Finishing and décor in Mokattam",
+        "slug": "finishing-decor-in-mokattam-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-mostakbal-city-en": {
+        "term_id": 1312,
+        "name": "Finishing and décor in Mostakbal City",
+        "slug": "finishing-decor-in-mostakbal-city-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-nasr-city-en": {
+        "term_id": 1380,
+        "name": "Finishing and décor in Nasr City",
+        "slug": "finishing-decor-in-nasr-city-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-new-capital-en": {
+        "term_id": 1300,
+        "name": "Finishing and décor in New Administrative Capital",
+        "slug": "finishing-decor-in-new-capital-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-new-borg-el-arab-en": {
+        "term_id": 1436,
+        "name": "Finishing and décor in New Borg El Arab",
+        "slug": "finishing-decor-in-new-borg-el-arab-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-new-damietta-en": {
+        "term_id": 1420,
+        "name": "Finishing and décor in New Damietta",
+        "slug": "finishing-decor-in-new-damietta-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-new-mansoura-en": {
+        "term_id": 1416,
+        "name": "Finishing and décor in New Mansoura",
+        "slug": "finishing-decor-in-new-mansoura-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-new-october-en": {
+        "term_id": 1400,
+        "name": "Finishing and décor in New October",
+        "slug": "finishing-decor-in-new-october-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-obour-en": {
+        "term_id": 1388,
+        "name": "Finishing and décor in Obour",
+        "slug": "finishing-decor-in-obour-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-port-said-en": {
+        "term_id": 1472,
+        "name": "Finishing and décor in Port Said",
+        "slug": "finishing-decor-in-port-said-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-qalyubia-en": {
+        "term_id": 1392,
+        "name": "Finishing and décor in Qalyubia",
+        "slug": "finishing-decor-in-qalyubia-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-qena-en": {
+        "term_id": 1496,
+        "name": "Finishing and décor in Qena",
+        "slug": "finishing-decor-in-qena-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-sharqia-en": {
+        "term_id": 1452,
+        "name": "Finishing and décor in Sharqia",
+        "slug": "finishing-decor-in-sharqia-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-sheikh-zayed-en": {
+        "term_id": 1288,
+        "name": "Finishing and décor in Sheikh Zayed",
+        "slug": "finishing-decor-in-sheikh-zayed-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-shorouk-en": {
+        "term_id": 1316,
+        "name": "Finishing and décor in Shorouk",
+        "slug": "finishing-decor-in-shorouk-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-smouha-en": {
+        "term_id": 1428,
+        "name": "Finishing and décor in Smouha",
+        "slug": "finishing-decor-in-smouha-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-sohag-en": {
+        "term_id": 1492,
+        "name": "Finishing and décor in Sohag",
+        "slug": "finishing-decor-in-sohag-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-suez-en": {
+        "term_id": 1476,
+        "name": "Finishing and décor in Suez",
+        "slug": "finishing-decor-in-suez-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-tanta-en": {
+        "term_id": 1440,
+        "name": "Finishing and décor in Tanta",
+        "slug": "finishing-decor-in-tanta-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-zagazig-en": {
+        "term_id": 1448,
+        "name": "Finishing and décor in Zagazig",
+        "slug": "finishing-decor-in-zagazig-en",
+        "count": 0,
+        "parent": 499
+      },
+      "finishing-decor-in-zamalek-en": {
+        "term_id": 1376,
+        "name": "Finishing and décor in Zamalek",
+        "slug": "finishing-decor-in-zamalek-en",
+        "count": 0,
+        "parent": 499
+      },
+      "gypsum-en": {
+        "term_id": 939,
+        "name": "Gypsum technician",
+        "slug": "gypsum-en",
+        "count": 0,
+        "parent": 659
+      },
+      "home-villa-cleaning-en": {
+        "term_id": 971,
+        "name": "Home and villa cleaning",
+        "slug": "home-villa-cleaning-en",
+        "count": 0,
+        "parent": 703
+      },
+      "home-villa-maintenance-en": {
+        "term_id": 943,
+        "name": "Home and villa maintenance",
+        "slug": "home-villa-maintenance-en",
+        "count": 0,
+        "parent": 707
+      },
+      "home-care-tips-en": {
+        "term_id": 987,
+        "name": "Home care tips",
+        "slug": "home-care-tips-en",
+        "count": 0,
+        "parent": 707
+      },
+      "cleaning-disinfection-en": {
+        "term_id": 995,
+        "name": "Home cleaning and disinfection",
+        "slug": "cleaning-disinfection-en",
+        "count": 0,
+        "parent": 703
+      },
+      "interior-design-en": {
+        "term_id": 959,
+        "name": "Interior design and décor",
+        "slug": "interior-design-en",
+        "count": 0,
+        "parent": 499
+      },
+      "leak-detection-en": {
+        "term_id": 1007,
+        "name": "Leak detection",
+        "slug": "leak-detection-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-en-unused": {
+        "term_id": 245,
+        "name": "Leak detection and insulation",
+        "slug": "leaks-insulation-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "leaks-insulation-en": {
+        "term_id": 713,
+        "name": "Leak detection and insulation",
+        "slug": "leaks-insulation-en",
+        "count": 6,
+        "parent": 0
+      },
+      "leaks-insulation-en-en": {
+        "term_id": 857,
+        "name": "Leak detection and insulation",
+        "slug": "leaks-insulation-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "leak-detection-insulation-en": {
+        "term_id": 947,
+        "name": "Leak detection and insulation",
+        "slug": "leak-detection-insulation-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-in-6th-of-october-en": {
+        "term_id": 1278,
+        "name": "Leak detection and insulation in 6th of October",
+        "slug": "leaks-insulation-in-6th-of-october-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-in-cairo-en": {
+        "term_id": 1266,
+        "name": "Leak detection and insulation in Cairo",
+        "slug": "leaks-insulation-in-cairo-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-in-egypt-nationwide-en": {
+        "term_id": 1508,
+        "name": "Leak detection and insulation in Egypt",
+        "slug": "leaks-insulation-in-egypt-nationwide-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-in-fifth-settlement-en": {
+        "term_id": 1262,
+        "name": "Leak detection and insulation in Fifth Settlement",
+        "slug": "leaks-insulation-in-fifth-settlement-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-in-giza-en": {
+        "term_id": 1274,
+        "name": "Leak detection and insulation in Giza",
+        "slug": "leaks-insulation-in-giza-en",
+        "count": 0,
+        "parent": 713
+      },
+      "leaks-insulation-in-sheikh-zayed-en": {
+        "term_id": 1270,
+        "name": "Leak detection and insulation in Sheikh Zayed",
+        "slug": "leaks-insulation-in-sheikh-zayed-en",
+        "count": 0,
+        "parent": 713
+      },
+      "maintenance-en-unused": {
+        "term_id": 243,
+        "name": "Maintenance",
+        "slug": "maintenance-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "maintenance-en": {
+        "term_id": 707,
+        "name": "Maintenance",
+        "slug": "maintenance-en",
+        "count": 8,
+        "parent": 0
+      },
+      "maintenance-en-en": {
+        "term_id": 855,
+        "name": "Maintenance",
+        "slug": "maintenance-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "maintenance-in-6th-of-october-en": {
+        "term_id": 1250,
+        "name": "Maintenance in 6th of October",
+        "slug": "maintenance-in-6th-of-october-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-cairo-en": {
+        "term_id": 1238,
+        "name": "Maintenance in Cairo",
+        "slug": "maintenance-in-cairo-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-egypt-nationwide-en": {
+        "term_id": 1512,
+        "name": "Maintenance in Egypt",
+        "slug": "maintenance-in-egypt-nationwide-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-fifth-settlement-en": {
+        "term_id": 1234,
+        "name": "Maintenance in Fifth Settlement",
+        "slug": "maintenance-in-fifth-settlement-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-giza-en": {
+        "term_id": 1246,
+        "name": "Maintenance in Giza",
+        "slug": "maintenance-in-giza-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-madinaty-en": {
+        "term_id": 1258,
+        "name": "Maintenance in Madinaty",
+        "slug": "maintenance-in-madinaty-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-new-capital-en": {
+        "term_id": 1254,
+        "name": "Maintenance in New Administrative Capital",
+        "slug": "maintenance-in-new-capital-en",
+        "count": 0,
+        "parent": 707
+      },
+      "maintenance-in-sheikh-zayed-en": {
+        "term_id": 1242,
+        "name": "Maintenance in Sheikh Zayed",
+        "slug": "maintenance-in-sheikh-zayed-en",
+        "count": 0,
+        "parent": 707
+      },
+      "painter-en": {
+        "term_id": 935,
+        "name": "Painter",
+        "slug": "painter-en",
+        "count": 0,
+        "parent": 659
+      },
+      "pest-control-homes-en": {
+        "term_id": 975,
+        "name": "Pest control",
+        "slug": "pest-control-homes-en",
+        "count": 0,
+        "parent": 719
+      },
+      "pest-control-en-unused": {
+        "term_id": 246,
+        "name": "Pest control and sanitizing",
+        "slug": "pest-control-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "pest-control-en": {
+        "term_id": 719,
+        "name": "Pest control and sanitizing",
+        "slug": "pest-control-en",
+        "count": 2,
+        "parent": 0
+      },
+      "pest-control-en-en": {
+        "term_id": 859,
+        "name": "Pest control and sanitizing",
+        "slug": "pest-control-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "pest-control-in-6th-of-october-en": {
+        "term_id": 1372,
+        "name": "Pest control and sanitizing in 6th of October",
+        "slug": "pest-control-in-6th-of-october-en",
+        "count": 0,
+        "parent": 719
+      },
+      "pest-control-in-cairo-en": {
+        "term_id": 1360,
+        "name": "Pest control and sanitizing in Cairo",
+        "slug": "pest-control-in-cairo-en",
+        "count": 0,
+        "parent": 719
+      },
+      "pest-control-in-egypt-nationwide-en": {
+        "term_id": 1520,
+        "name": "Pest control and sanitizing in Egypt",
+        "slug": "pest-control-in-egypt-nationwide-en",
+        "count": 0,
+        "parent": 719
+      },
+      "pest-control-in-fifth-settlement-en": {
+        "term_id": 1356,
+        "name": "Pest control and sanitizing in Fifth Settlement",
+        "slug": "pest-control-in-fifth-settlement-en",
+        "count": 0,
+        "parent": 719
+      },
+      "pest-control-in-giza-en": {
+        "term_id": 1368,
+        "name": "Pest control and sanitizing in Giza",
+        "slug": "pest-control-in-giza-en",
+        "count": 0,
+        "parent": 719
+      },
+      "pest-control-in-sheikh-zayed-en": {
+        "term_id": 1364,
+        "name": "Pest control and sanitizing in Sheikh Zayed",
+        "slug": "pest-control-in-sheikh-zayed-en",
+        "count": 0,
+        "parent": 719
+      },
+      "plumber-en": {
+        "term_id": 927,
+        "name": "Plumber",
+        "slug": "plumber-en",
+        "count": 0,
+        "parent": 659
+      },
+      "plumbing-general-maintenance-en": {
+        "term_id": 991,
+        "name": "Plumbing and general maintenance",
+        "slug": "plumbing-general-maintenance-en",
+        "count": 0,
+        "parent": 659
+      },
+      "preventive-maintenance-en": {
+        "term_id": 979,
+        "name": "Preventive maintenance",
+        "slug": "preventive-maintenance-en",
+        "count": 0,
+        "parent": 707
+      },
+      "roof-insulation-en": {
+        "term_id": 1003,
+        "name": "Roof waterproofing",
+        "slug": "roof-insulation-en",
+        "count": 0,
+        "parent": 713
+      },
+      "craftsmen-en-unused": {
+        "term_id": 242,
+        "name": "Trades and technicians",
+        "slug": "craftsmen-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "craftsmen-en": {
+        "term_id": 659,
+        "name": "Trades and technicians",
+        "slug": "craftsmen-en",
+        "count": 153,
+        "parent": 0
+      },
+      "craftsmen-en-en": {
+        "term_id": 841,
+        "name": "Trades and technicians",
+        "slug": "craftsmen-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "craftsmen-in-6th-of-october-en": {
+        "term_id": 1196,
+        "name": "Trades and technicians in 6th of October",
+        "slug": "craftsmen-in-6th-of-october-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-rehab-en": {
+        "term_id": 1214,
+        "name": "Trades and technicians in Al Rehab",
+        "slug": "craftsmen-in-rehab-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-alexandria-en": {
+        "term_id": 1111,
+        "name": "Trades and technicians in Alexandria",
+        "slug": "craftsmen-in-alexandria-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-assiut-en": {
+        "term_id": 1167,
+        "name": "Trades and technicians in Assiut",
+        "slug": "craftsmen-in-assiut-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-aswan-en": {
+        "term_id": 1183,
+        "name": "Trades and technicians in Aswan",
+        "slug": "craftsmen-in-aswan-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-badr-en": {
+        "term_id": 1071,
+        "name": "Trades and technicians in Badr City",
+        "slug": "craftsmen-in-badr-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-banha-en": {
+        "term_id": 1139,
+        "name": "Trades and technicians in Banha",
+        "slug": "craftsmen-in-banha-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-beni-suef-en": {
+        "term_id": 1159,
+        "name": "Trades and technicians in Beni Suef",
+        "slug": "craftsmen-in-beni-suef-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-cairo-en": {
+        "term_id": 1051,
+        "name": "Trades and technicians in Cairo",
+        "slug": "craftsmen-in-cairo-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-dakahlia-en": {
+        "term_id": 1091,
+        "name": "Trades and technicians in Dakahlia",
+        "slug": "craftsmen-in-dakahlia-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-damietta-en": {
+        "term_id": 1103,
+        "name": "Trades and technicians in Damietta",
+        "slug": "craftsmen-in-damietta-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-egypt-nationwide-en": {
+        "term_id": 1524,
+        "name": "Trades and technicians in Egypt",
+        "slug": "craftsmen-in-egypt-nationwide-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-mahalla-en": {
+        "term_id": 1143,
+        "name": "Trades and technicians in El Mahalla El Kubra",
+        "slug": "craftsmen-in-mahalla-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-fifth-settlement-en": {
+        "term_id": 1187,
+        "name": "Trades and technicians in Fifth Settlement",
+        "slug": "craftsmen-in-fifth-settlement-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-gharbia-en": {
+        "term_id": 1123,
+        "name": "Trades and technicians in Gharbia",
+        "slug": "craftsmen-in-gharbia-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-giza-en": {
+        "term_id": 1079,
+        "name": "Trades and technicians in Giza",
+        "slug": "craftsmen-in-giza-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-hadayek-october-en": {
+        "term_id": 1083,
+        "name": "Trades and technicians in Hadayek October",
+        "slug": "craftsmen-in-hadayek-october-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-heliopolis-en": {
+        "term_id": 1230,
+        "name": "Trades and technicians in Heliopolis",
+        "slug": "craftsmen-in-heliopolis-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-ismailia-en": {
+        "term_id": 1147,
+        "name": "Trades and technicians in Ismailia",
+        "slug": "craftsmen-in-ismailia-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-kafr-el-sheikh-en": {
+        "term_id": 1135,
+        "name": "Trades and technicians in Kafr El Sheikh",
+        "slug": "craftsmen-in-kafr-el-sheikh-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-luxor-en": {
+        "term_id": 1179,
+        "name": "Trades and technicians in Luxor",
+        "slug": "craftsmen-in-luxor-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-maadi-en": {
+        "term_id": 1226,
+        "name": "Trades and technicians in Maadi",
+        "slug": "craftsmen-in-maadi-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-madinaty-en": {
+        "term_id": 1210,
+        "name": "Trades and technicians in Madinaty",
+        "slug": "craftsmen-in-madinaty-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-mansoura-en": {
+        "term_id": 1087,
+        "name": "Trades and technicians in Mansoura",
+        "slug": "craftsmen-in-mansoura-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-minya-en": {
+        "term_id": 1163,
+        "name": "Trades and technicians in Minya",
+        "slug": "craftsmen-in-minya-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-mokattam-en": {
+        "term_id": 1059,
+        "name": "Trades and technicians in Mokattam",
+        "slug": "craftsmen-in-mokattam-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-mostakbal-city-en": {
+        "term_id": 1218,
+        "name": "Trades and technicians in Mostakbal City",
+        "slug": "craftsmen-in-mostakbal-city-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-nasr-city-en": {
+        "term_id": 1055,
+        "name": "Trades and technicians in Nasr City",
+        "slug": "craftsmen-in-nasr-city-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-new-capital-en": {
+        "term_id": 1206,
+        "name": "Trades and technicians in New Administrative Capital",
+        "slug": "craftsmen-in-new-capital-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-new-borg-el-arab-en": {
+        "term_id": 1115,
+        "name": "Trades and technicians in New Borg El Arab",
+        "slug": "craftsmen-in-new-borg-el-arab-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-new-damietta-en": {
+        "term_id": 1099,
+        "name": "Trades and technicians in New Damietta",
+        "slug": "craftsmen-in-new-damietta-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-new-mansoura-en": {
+        "term_id": 1095,
+        "name": "Trades and technicians in New Mansoura",
+        "slug": "craftsmen-in-new-mansoura-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-new-october-en": {
+        "term_id": 1075,
+        "name": "Trades and technicians in New October",
+        "slug": "craftsmen-in-new-october-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-obour-en": {
+        "term_id": 1063,
+        "name": "Trades and technicians in Obour",
+        "slug": "craftsmen-in-obour-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-port-said-en": {
+        "term_id": 1151,
+        "name": "Trades and technicians in Port Said",
+        "slug": "craftsmen-in-port-said-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-qalyubia-en": {
+        "term_id": 1067,
+        "name": "Trades and technicians in Qalyubia",
+        "slug": "craftsmen-in-qalyubia-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-qena-en": {
+        "term_id": 1175,
+        "name": "Trades and technicians in Qena",
+        "slug": "craftsmen-in-qena-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-sharqia-en": {
+        "term_id": 1131,
+        "name": "Trades and technicians in Sharqia",
+        "slug": "craftsmen-in-sharqia-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-sheikh-zayed-en": {
+        "term_id": 1192,
+        "name": "Trades and technicians in Sheikh Zayed",
+        "slug": "craftsmen-in-sheikh-zayed-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-shorouk-en": {
+        "term_id": 1222,
+        "name": "Trades and technicians in Shorouk",
+        "slug": "craftsmen-in-shorouk-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-smouha-en": {
+        "term_id": 1107,
+        "name": "Trades and technicians in Smouha",
+        "slug": "craftsmen-in-smouha-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-sohag-en": {
+        "term_id": 1171,
+        "name": "Trades and technicians in Sohag",
+        "slug": "craftsmen-in-sohag-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-suez-en": {
+        "term_id": 1155,
+        "name": "Trades and technicians in Suez",
+        "slug": "craftsmen-in-suez-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-tanta-en": {
+        "term_id": 1119,
+        "name": "Trades and technicians in Tanta",
+        "slug": "craftsmen-in-tanta-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-zagazig-en": {
+        "term_id": 1127,
+        "name": "Trades and technicians in Zagazig",
+        "slug": "craftsmen-in-zagazig-en",
+        "count": 0,
+        "parent": 659
+      },
+      "craftsmen-in-zamalek-en": {
+        "term_id": 1047,
+        "name": "Trades and technicians in Zamalek",
+        "slug": "craftsmen-in-zamalek-en",
+        "count": 0,
+        "parent": 659
+      },
+      "uncategorized": {
+        "term_id": 1,
+        "name": "Uncategorized",
+        "slug": "uncategorized",
+        "count": 1,
+        "parent": 0
+      },
+      "villa-finishing-en": {
+        "term_id": 955,
+        "name": "Villa finishing",
+        "slug": "villa-finishing-en",
+        "count": 0,
+        "parent": 499
+      },
+      "leak-inspection-en": {
+        "term_id": 983,
+        "name": "Water leak inspection",
+        "slug": "leak-inspection-en",
+        "count": 0,
+        "parent": 713
+      },
+      "preventive-maintenance": {
+        "term_id": 977,
+        "name": "الصيانة الدورية",
+        "slug": "preventive-maintenance",
+        "count": 0,
+        "parent": 236
+      },
+      "chalet-finishing": {
+        "term_id": 901,
+        "name": "تشطيب شاليهات",
+        "slug": "chalet-finishing",
+        "count": 5,
+        "parent": 234
+      },
+      "apartment-finishing": {
+        "term_id": 949,
+        "name": "تشطيب شقق",
+        "slug": "apartment-finishing",
+        "count": 0,
+        "parent": 233
+      },
+      "villa-finishing": {
+        "term_id": 953,
+        "name": "تشطيب فلل",
+        "slug": "villa-finishing",
+        "count": 0,
+        "parent": 233
+      },
+      "coastal-villa-finishing": {
+        "term_id": 905,
+        "name": "تشطيب فلل ساحلية",
+        "slug": "coastal-villa-finishing",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-custom-kitchens": {
+        "term_id": 913,
+        "name": "تفصيل مطابخ",
+        "slug": "coastal-custom-kitchens",
+        "count": 5,
+        "parent": 234
+      },
+      "custom-kitchens": {
+        "term_id": 961,
+        "name": "تفصيل مطابخ",
+        "slug": "custom-kitchens",
+        "count": 0,
+        "parent": 233
+      },
+      "clean": {
+        "term_id": 746,
+        "name": "تنظيف",
+        "slug": "clean",
+        "count": 1,
+        "parent": 0
+      },
+      "home-villa-cleaning": {
+        "term_id": 969,
+        "name": "تنظيف منازل وفلل",
+        "slug": "home-villa-cleaning",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-disinfection": {
+        "term_id": 993,
+        "name": "تنظيف وتعقيم",
+        "slug": "cleaning-disinfection",
+        "count": 0,
+        "parent": 237
+      },
+      "gypsum": {
+        "term_id": 937,
+        "name": "جبساتي",
+        "slug": "gypsum",
+        "count": 29,
+        "parent": 235
+      },
+      "finishing-decor": {
+        "term_id": 233,
+        "name": "خدمات التشطيبات والديكور",
+        "slug": "finishing-decor",
+        "count": 189,
+        "parent": 0
+      },
+      "coastal-finishing": {
+        "term_id": 234,
+        "name": "خدمات التشطيبات والديكور الساحلية",
+        "slug": "coastal-finishing",
+        "count": 25,
+        "parent": 0
+      },
+      "coastal-finishing-in-red-sea": {
+        "term_id": 1033,
+        "name": "خدمات التشطيبات والديكور الساحلية في البحر الأحمر",
+        "slug": "coastal-finishing-in-red-sea",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-north-coast": {
+        "term_id": 1009,
+        "name": "خدمات التشطيبات والديكور الساحلية في الساحل الشمالي",
+        "slug": "coastal-finishing-in-north-coast",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-suez": {
+        "term_id": 1041,
+        "name": "خدمات التشطيبات والديكور الساحلية في السويس",
+        "slug": "coastal-finishing-in-suez",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-new-alamein": {
+        "term_id": 1017,
+        "name": "خدمات التشطيبات والديكور الساحلية في العلمين الجديدة",
+        "slug": "coastal-finishing-in-new-alamein",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-ain-sokhna": {
+        "term_id": 1037,
+        "name": "خدمات التشطيبات والديكور الساحلية في العين السخنة",
+        "slug": "coastal-finishing-in-ain-sokhna",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-hurghada-red-sea": {
+        "term_id": 1029,
+        "name": "خدمات التشطيبات والديكور الساحلية في الغردقة والبحر الأحمر",
+        "slug": "coastal-finishing-in-hurghada-red-sea",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-ras-el-hekma": {
+        "term_id": 1025,
+        "name": "خدمات التشطيبات والديكور الساحلية في رأس الحكمة",
+        "slug": "coastal-finishing-in-ras-el-hekma",
+        "count": 5,
+        "parent": 234
+      },
+      "coastal-finishing-in-matrouh": {
+        "term_id": 1021,
+        "name": "خدمات التشطيبات والديكور الساحلية في مطروح",
+        "slug": "coastal-finishing-in-matrouh",
+        "count": 10,
+        "parent": 234
+      },
+      "coastal-finishing-in-matrouh-beheira": {
+        "term_id": 1013,
+        "name": "خدمات التشطيبات والديكور الساحلية في مطروح والبحيرة",
+        "slug": "coastal-finishing-in-matrouh-beheira",
+        "count": 5,
+        "parent": 234
+      },
+      "finishing-decor-in-6th-of-october": {
+        "term_id": 1294,
+        "name": "خدمات التشطيبات والديكور في 6 أكتوبر",
+        "slug": "finishing-decor-in-6th-of-october",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-aswan": {
+        "term_id": 1502,
+        "name": "خدمات التشطيبات والديكور في أسوان",
+        "slug": "finishing-decor-in-aswan",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-assiut": {
+        "term_id": 1486,
+        "name": "خدمات التشطيبات والديكور في أسيوط",
+        "slug": "finishing-decor-in-assiut",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-new-october": {
+        "term_id": 1398,
+        "name": "خدمات التشطيبات والديكور في أكتوبر الجديدة",
+        "slug": "finishing-decor-in-new-october",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-luxor": {
+        "term_id": 1498,
+        "name": "خدمات التشطيبات والديكور في الأقصر",
+        "slug": "finishing-decor-in-luxor",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-alexandria": {
+        "term_id": 1430,
+        "name": "خدمات التشطيبات والديكور في الإسكندرية",
+        "slug": "finishing-decor-in-alexandria",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-ismailia": {
+        "term_id": 1466,
+        "name": "خدمات التشطيبات والديكور في الإسماعيلية",
+        "slug": "finishing-decor-in-ismailia",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-fifth-settlement": {
+        "term_id": 1280,
+        "name": "خدمات التشطيبات والديكور في التجمع الخامس",
+        "slug": "finishing-decor-in-fifth-settlement",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-giza": {
+        "term_id": 1290,
+        "name": "خدمات التشطيبات والديكور في الجيزة",
+        "slug": "finishing-decor-in-giza",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-dakahlia": {
+        "term_id": 1410,
+        "name": "خدمات التشطيبات والديكور في الدقهلية",
+        "slug": "finishing-decor-in-dakahlia",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-rehab": {
+        "term_id": 1306,
+        "name": "خدمات التشطيبات والديكور في الرحاب",
+        "slug": "finishing-decor-in-rehab",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-zagazig": {
+        "term_id": 1446,
+        "name": "خدمات التشطيبات والديكور في الزقازيق",
+        "slug": "finishing-decor-in-zagazig",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-zamalek": {
+        "term_id": 1374,
+        "name": "خدمات التشطيبات والديكور في الزمالك",
+        "slug": "finishing-decor-in-zamalek",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-suez": {
+        "term_id": 1474,
+        "name": "خدمات التشطيبات والديكور في السويس",
+        "slug": "finishing-decor-in-suez",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-sharqia": {
+        "term_id": 1450,
+        "name": "خدمات التشطيبات والديكور في الشرقية",
+        "slug": "finishing-decor-in-sharqia",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-shorouk": {
+        "term_id": 1314,
+        "name": "خدمات التشطيبات والديكور في الشروق",
+        "slug": "finishing-decor-in-shorouk",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-sheikh-zayed": {
+        "term_id": 1286,
+        "name": "خدمات التشطيبات والديكور في الشيخ زايد",
+        "slug": "finishing-decor-in-sheikh-zayed",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-new-capital": {
+        "term_id": 1298,
+        "name": "خدمات التشطيبات والديكور في العاصمة الإدارية الجديدة",
+        "slug": "finishing-decor-in-new-capital",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-obour": {
+        "term_id": 1386,
+        "name": "خدمات التشطيبات والديكور في العبور",
+        "slug": "finishing-decor-in-obour",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-gharbia": {
+        "term_id": 1442,
+        "name": "خدمات التشطيبات والديكور في الغربية",
+        "slug": "finishing-decor-in-gharbia",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-cairo": {
+        "term_id": 1200,
+        "name": "خدمات التشطيبات والديكور في القاهرة",
+        "slug": "finishing-decor-in-cairo",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-qalyubia": {
+        "term_id": 1390,
+        "name": "خدمات التشطيبات والديكور في القليوبية",
+        "slug": "finishing-decor-in-qalyubia",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-mahalla": {
+        "term_id": 1462,
+        "name": "خدمات التشطيبات والديكور في المحلة الكبرى",
+        "slug": "finishing-decor-in-mahalla",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-maadi": {
+        "term_id": 1318,
+        "name": "خدمات التشطيبات والديكور في المعادي",
+        "slug": "finishing-decor-in-maadi",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-mokattam": {
+        "term_id": 1382,
+        "name": "خدمات التشطيبات والديكور في المقطم",
+        "slug": "finishing-decor-in-mokattam",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-mansoura": {
+        "term_id": 1406,
+        "name": "خدمات التشطيبات والديكور في المنصورة",
+        "slug": "finishing-decor-in-mansoura",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-new-mansoura": {
+        "term_id": 1414,
+        "name": "خدمات التشطيبات والديكور في المنصورة الجديدة",
+        "slug": "finishing-decor-in-new-mansoura",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-minya": {
+        "term_id": 1482,
+        "name": "خدمات التشطيبات والديكور في المنيا",
+        "slug": "finishing-decor-in-minya",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-badr": {
+        "term_id": 1394,
+        "name": "خدمات التشطيبات والديكور في بدر",
+        "slug": "finishing-decor-in-badr",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-new-borg-el-arab": {
+        "term_id": 1434,
+        "name": "خدمات التشطيبات والديكور في برج العرب الجديدة",
+        "slug": "finishing-decor-in-new-borg-el-arab",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-banha": {
+        "term_id": 1458,
+        "name": "خدمات التشطيبات والديكور في بنها",
+        "slug": "finishing-decor-in-banha",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-beni-suef": {
+        "term_id": 1478,
+        "name": "خدمات التشطيبات والديكور في بني سويف",
+        "slug": "finishing-decor-in-beni-suef",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-port-said": {
+        "term_id": 1470,
+        "name": "خدمات التشطيبات والديكور في بورسعيد",
+        "slug": "finishing-decor-in-port-said",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-hadayek-october": {
+        "term_id": 1402,
+        "name": "خدمات التشطيبات والديكور في حدائق أكتوبر",
+        "slug": "finishing-decor-in-hadayek-october",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-damietta": {
+        "term_id": 1422,
+        "name": "خدمات التشطيبات والديكور في دمياط",
+        "slug": "finishing-decor-in-damietta",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-new-damietta": {
+        "term_id": 1418,
+        "name": "خدمات التشطيبات والديكور في دمياط الجديدة",
+        "slug": "finishing-decor-in-new-damietta",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-smouha": {
+        "term_id": 1426,
+        "name": "خدمات التشطيبات والديكور في سموحة",
+        "slug": "finishing-decor-in-smouha",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-sohag": {
+        "term_id": 1490,
+        "name": "خدمات التشطيبات والديكور في سوهاج",
+        "slug": "finishing-decor-in-sohag",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-tanta": {
+        "term_id": 1438,
+        "name": "خدمات التشطيبات والديكور في طنطا",
+        "slug": "finishing-decor-in-tanta",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-qena": {
+        "term_id": 1494,
+        "name": "خدمات التشطيبات والديكور في قنا",
+        "slug": "finishing-decor-in-qena",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-kafr-el-sheikh": {
+        "term_id": 1454,
+        "name": "خدمات التشطيبات والديكور في كفر الشيخ",
+        "slug": "finishing-decor-in-kafr-el-sheikh",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-nasr-city": {
+        "term_id": 1378,
+        "name": "خدمات التشطيبات والديكور في مدينة نصر",
+        "slug": "finishing-decor-in-nasr-city",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-madinaty": {
+        "term_id": 1302,
+        "name": "خدمات التشطيبات والديكور في مدينتي",
+        "slug": "finishing-decor-in-madinaty",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-mostakbal-city": {
+        "term_id": 1310,
+        "name": "خدمات التشطيبات والديكور في مستقبل سيتي",
+        "slug": "finishing-decor-in-mostakbal-city",
+        "count": 0,
+        "parent": 233
+      },
+      "finishing-decor-in-heliopolis": {
+        "term_id": 1322,
+        "name": "خدمات التشطيبات والديكور في مصر الجديدة",
+        "slug": "finishing-decor-in-heliopolis",
+        "count": 0,
+        "parent": 233
+      },
+      "cleaning": {
+        "term_id": 237,
+        "name": "خدمات التنظيف",
+        "slug": "cleaning",
+        "count": 6,
+        "parent": 0
+      },
+      "cleaning-in-6th-of-october": {
+        "term_id": 1342,
+        "name": "خدمات التنظيف في 6 أكتوبر",
+        "slug": "cleaning-in-6th-of-october",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-fifth-settlement": {
+        "term_id": 1326,
+        "name": "خدمات التنظيف في التجمع الخامس",
+        "slug": "cleaning-in-fifth-settlement",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-giza": {
+        "term_id": 1338,
+        "name": "خدمات التنظيف في الجيزة",
+        "slug": "cleaning-in-giza",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-sheikh-zayed": {
+        "term_id": 1334,
+        "name": "خدمات التنظيف في الشيخ زايد",
+        "slug": "cleaning-in-sheikh-zayed",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-new-capital": {
+        "term_id": 1346,
+        "name": "خدمات التنظيف في العاصمة الإدارية الجديدة",
+        "slug": "cleaning-in-new-capital",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-cairo": {
+        "term_id": 1330,
+        "name": "خدمات التنظيف في القاهرة",
+        "slug": "cleaning-in-cairo",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-madinaty": {
+        "term_id": 1350,
+        "name": "خدمات التنظيف في مدينتي",
+        "slug": "cleaning-in-madinaty",
+        "count": 0,
+        "parent": 237
+      },
+      "cleaning-in-egypt-nationwide": {
+        "term_id": 1514,
+        "name": "خدمات التنظيف في مصر",
+        "slug": "cleaning-in-egypt-nationwide",
+        "count": 0,
+        "parent": 237
+      },
+      "craftsmen": {
+        "term_id": 235,
+        "name": "خدمات الحرفيين والفنيين",
+        "slug": "craftsmen",
+        "count": 191,
+        "parent": 0
+      },
+      "craftsmen-in-6th-of-october": {
+        "term_id": 1194,
+        "name": "خدمات الحرفيين والفنيين في 6 أكتوبر",
+        "slug": "craftsmen-in-6th-of-october",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-aswan": {
+        "term_id": 1181,
+        "name": "خدمات الحرفيين والفنيين في أسوان",
+        "slug": "craftsmen-in-aswan",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-assiut": {
+        "term_id": 1165,
+        "name": "خدمات الحرفيين والفنيين في أسيوط",
+        "slug": "craftsmen-in-assiut",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-new-october": {
+        "term_id": 1073,
+        "name": "خدمات الحرفيين والفنيين في أكتوبر الجديدة",
+        "slug": "craftsmen-in-new-october",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-luxor": {
+        "term_id": 1177,
+        "name": "خدمات الحرفيين والفنيين في الأقصر",
+        "slug": "craftsmen-in-luxor",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-alexandria": {
+        "term_id": 1109,
+        "name": "خدمات الحرفيين والفنيين في الإسكندرية",
+        "slug": "craftsmen-in-alexandria",
+        "count": 10,
+        "parent": 235
+      },
+      "craftsmen-in-ismailia": {
+        "term_id": 1145,
+        "name": "خدمات الحرفيين والفنيين في الإسماعيلية",
+        "slug": "craftsmen-in-ismailia",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-fifth-settlement": {
+        "term_id": 1185,
+        "name": "خدمات الحرفيين والفنيين في التجمع الخامس",
+        "slug": "craftsmen-in-fifth-settlement",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-giza": {
+        "term_id": 1077,
+        "name": "خدمات الحرفيين والفنيين في الجيزة",
+        "slug": "craftsmen-in-giza",
+        "count": 14,
+        "parent": 235
+      },
+      "craftsmen-in-dakahlia": {
+        "term_id": 1089,
+        "name": "خدمات الحرفيين والفنيين في الدقهلية",
+        "slug": "craftsmen-in-dakahlia",
+        "count": 10,
+        "parent": 235
+      },
+      "craftsmen-in-rehab": {
+        "term_id": 1212,
+        "name": "خدمات الحرفيين والفنيين في الرحاب",
+        "slug": "craftsmen-in-rehab",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-zagazig": {
+        "term_id": 1125,
+        "name": "خدمات الحرفيين والفنيين في الزقازيق",
+        "slug": "craftsmen-in-zagazig",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-zamalek": {
+        "term_id": 1045,
+        "name": "خدمات الحرفيين والفنيين في الزمالك",
+        "slug": "craftsmen-in-zamalek",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-suez": {
+        "term_id": 1153,
+        "name": "خدمات الحرفيين والفنيين في السويس",
+        "slug": "craftsmen-in-suez",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-sharqia": {
+        "term_id": 1129,
+        "name": "خدمات الحرفيين والفنيين في الشرقية",
+        "slug": "craftsmen-in-sharqia",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-shorouk": {
+        "term_id": 1220,
+        "name": "خدمات الحرفيين والفنيين في الشروق",
+        "slug": "craftsmen-in-shorouk",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-sheikh-zayed": {
+        "term_id": 1189,
+        "name": "خدمات الحرفيين والفنيين في الشيخ زايد",
+        "slug": "craftsmen-in-sheikh-zayed",
+        "count": 4,
+        "parent": 235
+      },
+      "craftsmen-in-new-capital": {
+        "term_id": 1198,
+        "name": "خدمات الحرفيين والفنيين في العاصمة الإدارية الجديدة",
+        "slug": "craftsmen-in-new-capital",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-obour": {
+        "term_id": 1061,
+        "name": "خدمات الحرفيين والفنيين في العبور",
+        "slug": "craftsmen-in-obour",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-gharbia": {
+        "term_id": 1121,
+        "name": "خدمات الحرفيين والفنيين في الغربية",
+        "slug": "craftsmen-in-gharbia",
+        "count": 10,
+        "parent": 235
+      },
+      "craftsmen-in-cairo": {
+        "term_id": 1049,
+        "name": "خدمات الحرفيين والفنيين في القاهرة",
+        "slug": "craftsmen-in-cairo",
+        "count": 25,
+        "parent": 235
+      },
+      "craftsmen-in-qalyubia": {
+        "term_id": 1065,
+        "name": "خدمات الحرفيين والفنيين في القليوبية",
+        "slug": "craftsmen-in-qalyubia",
+        "count": 10,
+        "parent": 235
+      },
+      "craftsmen-in-mahalla": {
+        "term_id": 1141,
+        "name": "خدمات الحرفيين والفنيين في المحلة الكبرى",
+        "slug": "craftsmen-in-mahalla",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-maadi": {
+        "term_id": 1224,
+        "name": "خدمات الحرفيين والفنيين في المعادي",
+        "slug": "craftsmen-in-maadi",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-mokattam": {
+        "term_id": 1057,
+        "name": "خدمات الحرفيين والفنيين في المقطم",
+        "slug": "craftsmen-in-mokattam",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-mansoura": {
+        "term_id": 1085,
+        "name": "خدمات الحرفيين والفنيين في المنصورة",
+        "slug": "craftsmen-in-mansoura",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-new-mansoura": {
+        "term_id": 1093,
+        "name": "خدمات الحرفيين والفنيين في المنصورة الجديدة",
+        "slug": "craftsmen-in-new-mansoura",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-minya": {
+        "term_id": 1161,
+        "name": "خدمات الحرفيين والفنيين في المنيا",
+        "slug": "craftsmen-in-minya",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-badr": {
+        "term_id": 1069,
+        "name": "خدمات الحرفيين والفنيين في بدر",
+        "slug": "craftsmen-in-badr",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-new-borg-el-arab": {
+        "term_id": 1113,
+        "name": "خدمات الحرفيين والفنيين في برج العرب الجديدة",
+        "slug": "craftsmen-in-new-borg-el-arab",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-banha": {
+        "term_id": 1137,
+        "name": "خدمات الحرفيين والفنيين في بنها",
+        "slug": "craftsmen-in-banha",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-beni-suef": {
+        "term_id": 1157,
+        "name": "خدمات الحرفيين والفنيين في بني سويف",
+        "slug": "craftsmen-in-beni-suef",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-port-said": {
+        "term_id": 1149,
+        "name": "خدمات الحرفيين والفنيين في بورسعيد",
+        "slug": "craftsmen-in-port-said",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-hadayek-october": {
+        "term_id": 1081,
+        "name": "خدمات الحرفيين والفنيين في حدائق أكتوبر",
+        "slug": "craftsmen-in-hadayek-october",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-damietta": {
+        "term_id": 1101,
+        "name": "خدمات الحرفيين والفنيين في دمياط",
+        "slug": "craftsmen-in-damietta",
+        "count": 10,
+        "parent": 235
+      },
+      "craftsmen-in-new-damietta": {
+        "term_id": 1097,
+        "name": "خدمات الحرفيين والفنيين في دمياط الجديدة",
+        "slug": "craftsmen-in-new-damietta",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-smouha": {
+        "term_id": 1105,
+        "name": "خدمات الحرفيين والفنيين في سموحة",
+        "slug": "craftsmen-in-smouha",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-sohag": {
+        "term_id": 1169,
+        "name": "خدمات الحرفيين والفنيين في سوهاج",
+        "slug": "craftsmen-in-sohag",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-tanta": {
+        "term_id": 1117,
+        "name": "خدمات الحرفيين والفنيين في طنطا",
+        "slug": "craftsmen-in-tanta",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-qena": {
+        "term_id": 1173,
+        "name": "خدمات الحرفيين والفنيين في قنا",
+        "slug": "craftsmen-in-qena",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-kafr-el-sheikh": {
+        "term_id": 1133,
+        "name": "خدمات الحرفيين والفنيين في كفر الشيخ",
+        "slug": "craftsmen-in-kafr-el-sheikh",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-nasr-city": {
+        "term_id": 1053,
+        "name": "خدمات الحرفيين والفنيين في مدينة نصر",
+        "slug": "craftsmen-in-nasr-city",
+        "count": 5,
+        "parent": 235
+      },
+      "craftsmen-in-madinaty": {
+        "term_id": 1208,
+        "name": "خدمات الحرفيين والفنيين في مدينتي",
+        "slug": "craftsmen-in-madinaty",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-mostakbal-city": {
+        "term_id": 1216,
+        "name": "خدمات الحرفيين والفنيين في مستقبل سيتي",
+        "slug": "craftsmen-in-mostakbal-city",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-egypt-nationwide": {
+        "term_id": 1522,
+        "name": "خدمات الحرفيين والفنيين في مصر",
+        "slug": "craftsmen-in-egypt-nationwide",
+        "count": 0,
+        "parent": 235
+      },
+      "craftsmen-in-heliopolis": {
+        "term_id": 1228,
+        "name": "خدمات الحرفيين والفنيين في مصر الجديدة",
+        "slug": "craftsmen-in-heliopolis",
+        "count": 0,
+        "parent": 235
+      },
+      "maintenance": {
+        "term_id": 236,
+        "name": "خدمات الصيانة",
+        "slug": "maintenance",
+        "count": 8,
+        "parent": 0
+      },
+      "maintenance-in-6th-of-october": {
+        "term_id": 1248,
+        "name": "خدمات الصيانة في 6 أكتوبر",
+        "slug": "maintenance-in-6th-of-october",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-fifth-settlement": {
+        "term_id": 1232,
+        "name": "خدمات الصيانة في التجمع الخامس",
+        "slug": "maintenance-in-fifth-settlement",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-giza": {
+        "term_id": 1244,
+        "name": "خدمات الصيانة في الجيزة",
+        "slug": "maintenance-in-giza",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-sheikh-zayed": {
+        "term_id": 1240,
+        "name": "خدمات الصيانة في الشيخ زايد",
+        "slug": "maintenance-in-sheikh-zayed",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-new-capital": {
+        "term_id": 1252,
+        "name": "خدمات الصيانة في العاصمة الإدارية الجديدة",
+        "slug": "maintenance-in-new-capital",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-cairo": {
+        "term_id": 1236,
+        "name": "خدمات الصيانة في القاهرة",
+        "slug": "maintenance-in-cairo",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-madinaty": {
+        "term_id": 1256,
+        "name": "خدمات الصيانة في مدينتي",
+        "slug": "maintenance-in-madinaty",
+        "count": 0,
+        "parent": 236
+      },
+      "maintenance-in-egypt-nationwide": {
+        "term_id": 1510,
+        "name": "خدمات الصيانة في مصر",
+        "slug": "maintenance-in-egypt-nationwide",
+        "count": 0,
+        "parent": 236
+      },
+      "leaks-insulation": {
+        "term_id": 238,
+        "name": "خدمات كشف التسربات والعزل",
+        "slug": "leaks-insulation",
+        "count": 6,
+        "parent": 0
+      },
+      "leaks-insulation-in-6th-of-october": {
+        "term_id": 1276,
+        "name": "خدمات كشف التسربات والعزل في 6 أكتوبر",
+        "slug": "leaks-insulation-in-6th-of-october",
+        "count": 0,
+        "parent": 238
+      },
+      "leaks-insulation-in-fifth-settlement": {
+        "term_id": 1260,
+        "name": "خدمات كشف التسربات والعزل في التجمع الخامس",
+        "slug": "leaks-insulation-in-fifth-settlement",
+        "count": 0,
+        "parent": 238
+      },
+      "leaks-insulation-in-giza": {
+        "term_id": 1272,
+        "name": "خدمات كشف التسربات والعزل في الجيزة",
+        "slug": "leaks-insulation-in-giza",
+        "count": 0,
+        "parent": 238
+      },
+      "leaks-insulation-in-sheikh-zayed": {
+        "term_id": 1268,
+        "name": "خدمات كشف التسربات والعزل في الشيخ زايد",
+        "slug": "leaks-insulation-in-sheikh-zayed",
+        "count": 0,
+        "parent": 238
+      },
+      "leaks-insulation-in-cairo": {
+        "term_id": 1264,
+        "name": "خدمات كشف التسربات والعزل في القاهرة",
+        "slug": "leaks-insulation-in-cairo",
+        "count": 0,
+        "parent": 238
+      },
+      "leaks-insulation-in-egypt-nationwide": {
+        "term_id": 1506,
+        "name": "خدمات كشف التسربات والعزل في مصر",
+        "slug": "leaks-insulation-in-egypt-nationwide",
+        "count": 0,
+        "parent": 238
+      },
+      "pest-control": {
+        "term_id": 239,
+        "name": "خدمات مكافحة الحشرات والتعقيم",
+        "slug": "pest-control",
+        "count": 4,
+        "parent": 0
+      },
+      "pest-control-in-6th-of-october": {
+        "term_id": 1370,
+        "name": "خدمات مكافحة الحشرات والتعقيم في 6 أكتوبر",
+        "slug": "pest-control-in-6th-of-october",
+        "count": 0,
+        "parent": 239
+      },
+      "pest-control-in-fifth-settlement": {
+        "term_id": 1354,
+        "name": "خدمات مكافحة الحشرات والتعقيم في التجمع الخامس",
+        "slug": "pest-control-in-fifth-settlement",
+        "count": 0,
+        "parent": 239
+      },
+      "pest-control-in-giza": {
+        "term_id": 1366,
+        "name": "خدمات مكافحة الحشرات والتعقيم في الجيزة",
+        "slug": "pest-control-in-giza",
+        "count": 0,
+        "parent": 239
+      },
+      "pest-control-in-sheikh-zayed": {
+        "term_id": 1362,
+        "name": "خدمات مكافحة الحشرات والتعقيم في الشيخ زايد",
+        "slug": "pest-control-in-sheikh-zayed",
+        "count": 0,
+        "parent": 239
+      },
+      "pest-control-in-cairo": {
+        "term_id": 1358,
+        "name": "خدمات مكافحة الحشرات والتعقيم في القاهرة",
+        "slug": "pest-control-in-cairo",
+        "count": 0,
+        "parent": 239
+      },
+      "pest-control-in-egypt-nationwide": {
+        "term_id": 1518,
+        "name": "خدمات مكافحة الحشرات والتعقيم في مصر",
+        "slug": "pest-control-in-egypt-nationwide",
+        "count": 0,
+        "parent": 239
+      },
+      "dressing-room": {
+        "term_id": 965,
+        "name": "دريسينج روم",
+        "slug": "dressing-room",
+        "count": 0,
+        "parent": 233
+      },
+      "interior-design": {
+        "term_id": 957,
+        "name": "ديكورات وتصميم داخلي",
+        "slug": "interior-design",
+        "count": 0,
+        "parent": 233
+      },
+      "coastal-interior-design": {
+        "term_id": 909,
+        "name": "ديكورات وتصميم داخلي ساحلي",
+        "slug": "coastal-interior-design",
+        "count": 5,
+        "parent": 234
+      },
+      "plumber": {
+        "term_id": 925,
+        "name": "سباك",
+        "slug": "plumber",
+        "count": 30,
+        "parent": 235
+      },
+      "plumbing-general-maintenance": {
+        "term_id": 989,
+        "name": "سباكة وصيانة عامة",
+        "slug": "plumbing-general-maintenance",
+        "count": 0,
+        "parent": 235
+      },
+      "maint": {
+        "term_id": 744,
+        "name": "صيانة",
+        "slug": "maint",
+        "count": 1,
+        "parent": 0
+      },
+      "ac-maintenance": {
+        "term_id": 997,
+        "name": "صيانة التكييف",
+        "slug": "ac-maintenance",
+        "count": 0,
+        "parent": 236
+      },
+      "home-villa-maintenance": {
+        "term_id": 941,
+        "name": "صيانة منازل وفلل",
+        "slug": "home-villa-maintenance",
+        "count": 0,
+        "parent": 236
+      },
+      "insul": {
+        "term_id": 742,
+        "name": "عزل",
+        "slug": "insul",
+        "count": 1,
+        "parent": 0
+      },
+      "roof-insulation": {
+        "term_id": 1001,
+        "name": "عزل أسطح",
+        "slug": "roof-insulation",
+        "count": 0,
+        "parent": 238
+      },
+      "%d8%ba%d9%8a%d8%b1-%d9%85%d8%b5%d9%86%d9%81-en": {
+        "term_id": 252,
+        "name": "غير مصنف",
+        "slug": "%d8%ba%d9%8a%d8%b1-%d9%85%d8%b5%d9%86%d9%81-en",
+        "count": 96,
+        "parent": 0
+      },
+      "%d8%ba%d9%8a%d8%b1-%d9%85%d8%b5%d9%86%d9%81-en-en": {
+        "term_id": 761,
+        "name": "غير مصنف",
+        "slug": "%d8%ba%d9%8a%d8%b1-%d9%85%d8%b5%d9%86%d9%81-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "leak-inspection": {
+        "term_id": 981,
+        "name": "فحص تسربات المياه",
+        "slug": "leak-inspection",
+        "count": 0,
+        "parent": 238
+      },
+      "chalet-furnishing": {
+        "term_id": 917,
+        "name": "فرش وتجهيز شاليهات للإيجار",
+        "slug": "chalet-furnishing",
+        "count": 5,
+        "parent": 234
+      },
+      "leak": {
+        "term_id": 740,
+        "name": "كشف تسربات",
+        "slug": "leak",
+        "count": 1,
+        "parent": 0
+      },
+      "leak-detection": {
+        "term_id": 1005,
+        "name": "كشف تسربات",
+        "slug": "leak-detection",
+        "count": 0,
+        "parent": 238
+      },
+      "leak-detection-insulation": {
+        "term_id": 945,
+        "name": "كشف تسربات وعزل",
+        "slug": "leak-detection-insulation",
+        "count": 0,
+        "parent": 238
+      },
+      "electrician": {
+        "term_id": 929,
+        "name": "كهربائي",
+        "slug": "electrician",
+        "count": 30,
+        "parent": 235
+      },
+      "pest-control-homes": {
+        "term_id": 973,
+        "name": "مكافحة الحشرات",
+        "slug": "pest-control-homes",
+        "count": 0,
+        "parent": 239
+      },
+      "carpenter": {
+        "term_id": 921,
+        "name": "نجار",
+        "slug": "carpenter",
+        "count": 30,
+        "parent": 235
+      },
+      "home-care-tips": {
+        "term_id": 985,
+        "name": "نصائح العناية بالمنزل",
+        "slug": "home-care-tips",
+        "count": 0,
+        "parent": 236
+      },
+      "painter": {
+        "term_id": 933,
+        "name": "نقاش",
+        "slug": "painter",
+        "count": 30,
+        "parent": 235
+      }
+    },
+    "cities": {
+      "6th-of-october": {
+        "term_id": 89,
+        "name": "6 أكتوبر",
+        "slug": "6th-of-october",
+        "count": 14,
+        "parent": 0
+      },
+      "6th-of-october-en-unused": {
+        "term_id": 192,
+        "name": "6th of October",
+        "slug": "6th-of-october-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "6th-of-october-en": {
+        "term_id": 501,
+        "name": "6th of October",
+        "slug": "6th-of-october-en",
+        "count": 14,
+        "parent": 0
+      },
+      "6th-of-october-en-en": {
+        "term_id": 765,
+        "name": "6th of October",
+        "slug": "6th-of-october-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "ain-sokhna-en-unused": {
+        "term_id": 226,
+        "name": "Ain Sokhna",
+        "slug": "ain-sokhna-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "ain-sokhna-en": {
+        "term_id": 665,
+        "name": "Ain Sokhna",
+        "slug": "ain-sokhna-en",
+        "count": 5,
+        "parent": 0
+      },
+      "ain-sokhna-en-en": {
+        "term_id": 845,
+        "name": "Ain Sokhna",
+        "slug": "ain-sokhna-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "rehab-en-unused": {
+        "term_id": 198,
+        "name": "Al Rehab",
+        "slug": "rehab-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "rehab-en": {
+        "term_id": 511,
+        "name": "Al Rehab",
+        "slug": "rehab-en",
+        "count": 10,
+        "parent": 0
+      },
+      "rehab-en-en": {
+        "term_id": 767,
+        "name": "Al Rehab",
+        "slug": "rehab-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "alexandria-en": {
+        "term_id": 891,
+        "name": "Alexandria",
+        "slug": "alexandria-en",
+        "count": 0,
+        "parent": 0
+      },
+      "assiut-en-unused": {
+        "term_id": 178,
+        "name": "Assiut",
+        "slug": "assiut-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "assiut-en": {
+        "term_id": 515,
+        "name": "Assiut",
+        "slug": "assiut-en",
+        "count": 10,
+        "parent": 0
+      },
+      "assiut-en-en": {
+        "term_id": 769,
+        "name": "Assiut",
+        "slug": "assiut-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "aswan-en-unused": {
+        "term_id": 186,
+        "name": "Aswan",
+        "slug": "aswan-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "aswan-en": {
+        "term_id": 519,
+        "name": "Aswan",
+        "slug": "aswan-en",
+        "count": 10,
+        "parent": 0
+      },
+      "aswan-en-en": {
+        "term_id": 771,
+        "name": "Aswan",
+        "slug": "aswan-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "badr-en-unused": {
+        "term_id": 140,
+        "name": "Badr City",
+        "slug": "badr-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "badr-en": {
+        "term_id": 523,
+        "name": "Badr City",
+        "slug": "badr-en",
+        "count": 9,
+        "parent": 0
+      },
+      "badr-en-en": {
+        "term_id": 773,
+        "name": "Badr City",
+        "slug": "badr-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "banha-en-unused": {
+        "term_id": 164,
+        "name": "Banha",
+        "slug": "banha-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "banha-en": {
+        "term_id": 527,
+        "name": "Banha",
+        "slug": "banha-en",
+        "count": 10,
+        "parent": 0
+      },
+      "banha-en-en": {
+        "term_id": 775,
+        "name": "Banha",
+        "slug": "banha-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "beni-suef-en-unused": {
+        "term_id": 174,
+        "name": "Beni Suef",
+        "slug": "beni-suef-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "beni-suef-en": {
+        "term_id": 531,
+        "name": "Beni Suef",
+        "slug": "beni-suef-en",
+        "count": 10,
+        "parent": 0
+      },
+      "beni-suef-en-en": {
+        "term_id": 777,
+        "name": "Beni Suef",
+        "slug": "beni-suef-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "cairo-en": {
+        "term_id": 875,
+        "name": "Cairo",
+        "slug": "cairo-en",
+        "count": 0,
+        "parent": 0
+      },
+      "dakahlia-en": {
+        "term_id": 887,
+        "name": "Dakahlia",
+        "slug": "dakahlia-en",
+        "count": 0,
+        "parent": 0
+      },
+      "damietta-en-unused": {
+        "term_id": 160,
+        "name": "Damietta",
+        "slug": "damietta-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "damietta-en": {
+        "term_id": 535,
+        "name": "Damietta",
+        "slug": "damietta-en",
+        "count": 9,
+        "parent": 0
+      },
+      "damietta-en-en": {
+        "term_id": 779,
+        "name": "Damietta",
+        "slug": "damietta-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "egypt-nationwide-en": {
+        "term_id": 1204,
+        "name": "Egypt",
+        "slug": "egypt-nationwide-en",
+        "count": 0,
+        "parent": 0
+      },
+      "mahalla-en-unused": {
+        "term_id": 166,
+        "name": "El Mahalla El Kubra",
+        "slug": "mahalla-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "mahalla-en": {
+        "term_id": 539,
+        "name": "El Mahalla El Kubra",
+        "slug": "mahalla-en",
+        "count": 10,
+        "parent": 0
+      },
+      "mahalla-en-en": {
+        "term_id": 781,
+        "name": "El Mahalla El Kubra",
+        "slug": "mahalla-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "fifth-settlement-en-unused": {
+        "term_id": 188,
+        "name": "Fifth Settlement",
+        "slug": "fifth-settlement-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "fifth-settlement-en": {
+        "term_id": 543,
+        "name": "Fifth Settlement",
+        "slug": "fifth-settlement-en",
+        "count": 14,
+        "parent": 0
+      },
+      "fifth-settlement-en-en": {
+        "term_id": 783,
+        "name": "Fifth Settlement",
+        "slug": "fifth-settlement-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "gharbia-en": {
+        "term_id": 895,
+        "name": "Gharbia",
+        "slug": "gharbia-en",
+        "count": 0,
+        "parent": 0
+      },
+      "giza-en": {
+        "term_id": 883,
+        "name": "Giza",
+        "slug": "giza-en",
+        "count": 0,
+        "parent": 0
+      },
+      "hadayek-october-en-unused": {
+        "term_id": 144,
+        "name": "Hadayek October",
+        "slug": "hadayek-october-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "hadayek-october-en": {
+        "term_id": 547,
+        "name": "Hadayek October",
+        "slug": "hadayek-october-en",
+        "count": 9,
+        "parent": 0
+      },
+      "hadayek-october-en-en": {
+        "term_id": 785,
+        "name": "Hadayek October",
+        "slug": "hadayek-october-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "heliopolis-en-unused": {
+        "term_id": 206,
+        "name": "Heliopolis",
+        "slug": "heliopolis-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "heliopolis-en": {
+        "term_id": 551,
+        "name": "Heliopolis",
+        "slug": "heliopolis-en",
+        "count": 10,
+        "parent": 0
+      },
+      "heliopolis-en-en": {
+        "term_id": 787,
+        "name": "Heliopolis",
+        "slug": "heliopolis-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "hurghada-red-sea-en-unused": {
+        "term_id": 224,
+        "name": "Hurghada and the Red Sea",
+        "slug": "hurghada-red-sea-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "hurghada-red-sea-en": {
+        "term_id": 671,
+        "name": "Hurghada and the Red Sea",
+        "slug": "hurghada-red-sea-en",
+        "count": 5,
+        "parent": 0
+      },
+      "hurghada-red-sea-en-en": {
+        "term_id": 847,
+        "name": "Hurghada and the Red Sea",
+        "slug": "hurghada-red-sea-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "ismailia-en-unused": {
+        "term_id": 168,
+        "name": "Ismailia",
+        "slug": "ismailia-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "ismailia-en": {
+        "term_id": 555,
+        "name": "Ismailia",
+        "slug": "ismailia-en",
+        "count": 10,
+        "parent": 0
+      },
+      "ismailia-en-en": {
+        "term_id": 789,
+        "name": "Ismailia",
+        "slug": "ismailia-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "kafr-el-sheikh-en-unused": {
+        "term_id": 162,
+        "name": "Kafr El Sheikh",
+        "slug": "kafr-el-sheikh-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "kafr-el-sheikh-en": {
+        "term_id": 559,
+        "name": "Kafr El Sheikh",
+        "slug": "kafr-el-sheikh-en",
+        "count": 9,
+        "parent": 0
+      },
+      "kafr-el-sheikh-en-en": {
+        "term_id": 791,
+        "name": "Kafr El Sheikh",
+        "slug": "kafr-el-sheikh-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "luxor-en-unused": {
+        "term_id": 184,
+        "name": "Luxor",
+        "slug": "luxor-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "luxor-en": {
+        "term_id": 563,
+        "name": "Luxor",
+        "slug": "luxor-en",
+        "count": 10,
+        "parent": 0
+      },
+      "luxor-en-en": {
+        "term_id": 793,
+        "name": "Luxor",
+        "slug": "luxor-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "maadi-en-unused": {
+        "term_id": 204,
+        "name": "Maadi",
+        "slug": "maadi-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "maadi-en": {
+        "term_id": 567,
+        "name": "Maadi",
+        "slug": "maadi-en",
+        "count": 10,
+        "parent": 0
+      },
+      "maadi-en-en": {
+        "term_id": 795,
+        "name": "Maadi",
+        "slug": "maadi-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "madinaty-en-unused": {
+        "term_id": 196,
+        "name": "Madinaty",
+        "slug": "madinaty-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "madinaty-en": {
+        "term_id": 571,
+        "name": "Madinaty",
+        "slug": "madinaty-en",
+        "count": 12,
+        "parent": 0
+      },
+      "madinaty-en-en": {
+        "term_id": 797,
+        "name": "Madinaty",
+        "slug": "madinaty-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "mansoura-en-unused": {
+        "term_id": 146,
+        "name": "Mansoura",
+        "slug": "mansoura-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "mansoura-en": {
+        "term_id": 575,
+        "name": "Mansoura",
+        "slug": "mansoura-en",
+        "count": 9,
+        "parent": 0
+      },
+      "mansoura-en-en": {
+        "term_id": 799,
+        "name": "Mansoura",
+        "slug": "mansoura-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "matrouh-en": {
+        "term_id": 867,
+        "name": "Matrouh",
+        "slug": "matrouh-en",
+        "count": 0,
+        "parent": 0
+      },
+      "matrouh-beheira-en": {
+        "term_id": 863,
+        "name": "Matrouh and Beheira",
+        "slug": "matrouh-beheira-en",
+        "count": 0,
+        "parent": 0
+      },
+      "minya-en-unused": {
+        "term_id": 176,
+        "name": "Minya",
+        "slug": "minya-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "minya-en": {
+        "term_id": 579,
+        "name": "Minya",
+        "slug": "minya-en",
+        "count": 10,
+        "parent": 0
+      },
+      "minya-en-en": {
+        "term_id": 801,
+        "name": "Minya",
+        "slug": "minya-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "mokattam-en-unused": {
+        "term_id": 136,
+        "name": "Mokattam",
+        "slug": "mokattam-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "mokattam-en": {
+        "term_id": 583,
+        "name": "Mokattam",
+        "slug": "mokattam-en",
+        "count": 8,
+        "parent": 0
+      },
+      "mokattam-en-en": {
+        "term_id": 803,
+        "name": "Mokattam",
+        "slug": "mokattam-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "mostakbal-city-en-unused": {
+        "term_id": 200,
+        "name": "Mostakbal City",
+        "slug": "mostakbal-city-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "mostakbal-city-en": {
+        "term_id": 587,
+        "name": "Mostakbal City",
+        "slug": "mostakbal-city-en",
+        "count": 10,
+        "parent": 0
+      },
+      "mostakbal-city-en-en": {
+        "term_id": 805,
+        "name": "Mostakbal City",
+        "slug": "mostakbal-city-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "nasr-city-en-unused": {
+        "term_id": 134,
+        "name": "Nasr City",
+        "slug": "nasr-city-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "nasr-city-en": {
+        "term_id": 591,
+        "name": "Nasr City",
+        "slug": "nasr-city-en",
+        "count": 8,
+        "parent": 0
+      },
+      "nasr-city-en-en": {
+        "term_id": 807,
+        "name": "Nasr City",
+        "slug": "nasr-city-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "new-capital-en-unused": {
+        "term_id": 194,
+        "name": "New Administrative Capital",
+        "slug": "new-capital-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "new-capital-en": {
+        "term_id": 595,
+        "name": "New Administrative Capital",
+        "slug": "new-capital-en",
+        "count": 12,
+        "parent": 0
+      },
+      "new-capital-en-en": {
+        "term_id": 809,
+        "name": "New Administrative Capital",
+        "slug": "new-capital-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "new-alamein-en-unused": {
+        "term_id": 125,
+        "name": "New Alamein",
+        "slug": "new-alamein-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "new-alamein-en": {
+        "term_id": 675,
+        "name": "New Alamein",
+        "slug": "new-alamein-en",
+        "count": 5,
+        "parent": 0
+      },
+      "new-alamein-en-en": {
+        "term_id": 849,
+        "name": "New Alamein",
+        "slug": "new-alamein-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "new-borg-el-arab-en-unused": {
+        "term_id": 154,
+        "name": "New Borg El Arab",
+        "slug": "new-borg-el-arab-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "new-borg-el-arab-en": {
+        "term_id": 599,
+        "name": "New Borg El Arab",
+        "slug": "new-borg-el-arab-en",
+        "count": 8,
+        "parent": 0
+      },
+      "new-borg-el-arab-en-en": {
+        "term_id": 811,
+        "name": "New Borg El Arab",
+        "slug": "new-borg-el-arab-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "new-damietta-en-unused": {
+        "term_id": 150,
+        "name": "New Damietta",
+        "slug": "new-damietta-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "new-damietta-en": {
+        "term_id": 603,
+        "name": "New Damietta",
+        "slug": "new-damietta-en",
+        "count": 8,
+        "parent": 0
+      },
+      "new-damietta-en-en": {
+        "term_id": 813,
+        "name": "New Damietta",
+        "slug": "new-damietta-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "new-mansoura-en-unused": {
+        "term_id": 148,
+        "name": "New Mansoura",
+        "slug": "new-mansoura-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "new-mansoura-en": {
+        "term_id": 607,
+        "name": "New Mansoura",
+        "slug": "new-mansoura-en",
+        "count": 8,
+        "parent": 0
+      },
+      "new-mansoura-en-en": {
+        "term_id": 815,
+        "name": "New Mansoura",
+        "slug": "new-mansoura-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "new-october-en-unused": {
+        "term_id": 142,
+        "name": "New October",
+        "slug": "new-october-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "new-october-en": {
+        "term_id": 611,
+        "name": "New October",
+        "slug": "new-october-en",
+        "count": 8,
+        "parent": 0
+      },
+      "new-october-en-en": {
+        "term_id": 817,
+        "name": "New October",
+        "slug": "new-october-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "north-coast-en-unused": {
+        "term_id": 119,
+        "name": "North Coast",
+        "slug": "north-coast-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "north-coast-en": {
+        "term_id": 679,
+        "name": "North Coast",
+        "slug": "north-coast-en",
+        "count": 5,
+        "parent": 0
+      },
+      "north-coast-en-en": {
+        "term_id": 759,
+        "name": "North Coast",
+        "slug": "north-coast-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "obour-en-unused": {
+        "term_id": 138,
+        "name": "Obour",
+        "slug": "obour-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "obour-en": {
+        "term_id": 615,
+        "name": "Obour",
+        "slug": "obour-en",
+        "count": 8,
+        "parent": 0
+      },
+      "obour-en-en": {
+        "term_id": 819,
+        "name": "Obour",
+        "slug": "obour-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "port-said-en-unused": {
+        "term_id": 170,
+        "name": "Port Said",
+        "slug": "port-said-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "port-said-en": {
+        "term_id": 619,
+        "name": "Port Said",
+        "slug": "port-said-en",
+        "count": 10,
+        "parent": 0
+      },
+      "port-said-en-en": {
+        "term_id": 821,
+        "name": "Port Said",
+        "slug": "port-said-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "qalyubia-en": {
+        "term_id": 879,
+        "name": "Qalyubia",
+        "slug": "qalyubia-en",
+        "count": 0,
+        "parent": 0
+      },
+      "qena-en-unused": {
+        "term_id": 182,
+        "name": "Qena",
+        "slug": "qena-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "qena-en": {
+        "term_id": 623,
+        "name": "Qena",
+        "slug": "qena-en",
+        "count": 10,
+        "parent": 0
+      },
+      "qena-en-en": {
+        "term_id": 823,
+        "name": "Qena",
+        "slug": "qena-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "ras-el-hekma-en-unused": {
+        "term_id": 222,
+        "name": "Ras El Hekma",
+        "slug": "ras-el-hekma-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "ras-el-hekma-en": {
+        "term_id": 683,
+        "name": "Ras El Hekma",
+        "slug": "ras-el-hekma-en",
+        "count": 5,
+        "parent": 0
+      },
+      "ras-el-hekma-en-en": {
+        "term_id": 851,
+        "name": "Ras El Hekma",
+        "slug": "ras-el-hekma-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "red-sea-en": {
+        "term_id": 871,
+        "name": "Red Sea",
+        "slug": "red-sea-en",
+        "count": 0,
+        "parent": 0
+      },
+      "sharqia-en": {
+        "term_id": 899,
+        "name": "Sharqia",
+        "slug": "sharqia-en",
+        "count": 0,
+        "parent": 0
+      },
+      "sheikh-zayed-en-unused": {
+        "term_id": 190,
+        "name": "Sheikh Zayed",
+        "slug": "sheikh-zayed-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "sheikh-zayed-en": {
+        "term_id": 627,
+        "name": "Sheikh Zayed",
+        "slug": "sheikh-zayed-en",
+        "count": 14,
+        "parent": 0
+      },
+      "sheikh-zayed-en-en": {
+        "term_id": 825,
+        "name": "Sheikh Zayed",
+        "slug": "sheikh-zayed-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "shorouk-en-unused": {
+        "term_id": 202,
+        "name": "Shorouk",
+        "slug": "shorouk-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "shorouk-en": {
+        "term_id": 631,
+        "name": "Shorouk",
+        "slug": "shorouk-en",
+        "count": 10,
+        "parent": 0
+      },
+      "shorouk-en-en": {
+        "term_id": 827,
+        "name": "Shorouk",
+        "slug": "shorouk-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "smouha-en-unused": {
+        "term_id": 152,
+        "name": "Smouha",
+        "slug": "smouha-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "smouha-en": {
+        "term_id": 635,
+        "name": "Smouha",
+        "slug": "smouha-en",
+        "count": 8,
+        "parent": 0
+      },
+      "smouha-en-en": {
+        "term_id": 829,
+        "name": "Smouha",
+        "slug": "smouha-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "sohag-en-unused": {
+        "term_id": 180,
+        "name": "Sohag",
+        "slug": "sohag-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "sohag-en": {
+        "term_id": 639,
+        "name": "Sohag",
+        "slug": "sohag-en",
+        "count": 10,
+        "parent": 0
+      },
+      "sohag-en-en": {
+        "term_id": 831,
+        "name": "Sohag",
+        "slug": "sohag-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "suez-en-unused": {
+        "term_id": 172,
+        "name": "Suez",
+        "slug": "suez-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "suez-en": {
+        "term_id": 643,
+        "name": "Suez",
+        "slug": "suez-en",
+        "count": 10,
+        "parent": 0
+      },
+      "suez-en-en": {
+        "term_id": 833,
+        "name": "Suez",
+        "slug": "suez-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "tanta-en-unused": {
+        "term_id": 156,
+        "name": "Tanta",
+        "slug": "tanta-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "tanta-en": {
+        "term_id": 647,
+        "name": "Tanta",
+        "slug": "tanta-en",
+        "count": 8,
+        "parent": 0
+      },
+      "tanta-en-en": {
+        "term_id": 835,
+        "name": "Tanta",
+        "slug": "tanta-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "zagazig-en-unused": {
+        "term_id": 158,
+        "name": "Zagazig",
+        "slug": "zagazig-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "zagazig-en": {
+        "term_id": 651,
+        "name": "Zagazig",
+        "slug": "zagazig-en",
+        "count": 8,
+        "parent": 0
+      },
+      "zagazig-en-en": {
+        "term_id": 837,
+        "name": "Zagazig",
+        "slug": "zagazig-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "zamalek-en-unused": {
+        "term_id": 128,
+        "name": "Zamalek",
+        "slug": "zamalek-en-unused",
+        "count": 0,
+        "parent": 0
+      },
+      "zamalek-en": {
+        "term_id": 655,
+        "name": "Zamalek",
+        "slug": "zamalek-en",
+        "count": 8,
+        "parent": 0
+      },
+      "zamalek-en-en": {
+        "term_id": 839,
+        "name": "Zamalek",
+        "slug": "zamalek-en-en",
+        "count": 0,
+        "parent": 0
+      },
+      "aswan": {
+        "term_id": 84,
+        "name": "أسوان",
+        "slug": "aswan",
+        "count": 10,
+        "parent": 0
+      },
+      "assiut": {
+        "term_id": 76,
+        "name": "أسيوط",
+        "slug": "assiut",
+        "count": 10,
+        "parent": 0
+      },
+      "new-october": {
+        "term_id": 40,
+        "name": "أكتوبر الجديدة",
+        "slug": "new-october",
+        "count": 10,
+        "parent": 0
+      },
+      "luxor": {
+        "term_id": 82,
+        "name": "الأقصر",
+        "slug": "luxor",
+        "count": 10,
+        "parent": 0
+      },
+      "alexandria": {
+        "term_id": 889,
+        "name": "الإسكندرية",
+        "slug": "alexandria",
+        "count": 10,
+        "parent": 0
+      },
+      "ismailia": {
+        "term_id": 66,
+        "name": "الإسماعيلية",
+        "slug": "ismailia",
+        "count": 10,
+        "parent": 0
+      },
+      "red-sea": {
+        "term_id": 869,
+        "name": "البحر الأحمر",
+        "slug": "red-sea",
+        "count": 5,
+        "parent": 0
+      },
+      "fifth-settlement": {
+        "term_id": 3,
+        "name": "التجمع الخامس",
+        "slug": "fifth-settlement",
+        "count": 14,
+        "parent": 0
+      },
+      "giza": {
+        "term_id": 881,
+        "name": "الجيزة",
+        "slug": "giza",
+        "count": 14,
+        "parent": 0
+      },
+      "dakahlia": {
+        "term_id": 885,
+        "name": "الدقهلية",
+        "slug": "dakahlia",
+        "count": 10,
+        "parent": 0
+      },
+      "rehab": {
+        "term_id": 95,
+        "name": "الرحاب",
+        "slug": "rehab",
+        "count": 10,
+        "parent": 0
+      },
+      "zagazig": {
+        "term_id": 56,
+        "name": "الزقازيق",
+        "slug": "zagazig",
+        "count": 10,
+        "parent": 0
+      },
+      "zamalek": {
+        "term_id": 23,
+        "name": "الزمالك",
+        "slug": "zamalek",
+        "count": 10,
+        "parent": 0
+      },
+      "north-coast": {
+        "term_id": 5,
+        "name": "الساحل الشمالي",
+        "slug": "north-coast",
+        "count": 5,
+        "parent": 0
+      },
+      "suez": {
+        "term_id": 70,
+        "name": "السويس",
+        "slug": "suez",
+        "count": 15,
+        "parent": 0
+      },
+      "sharqia": {
+        "term_id": 897,
+        "name": "الشرقية",
+        "slug": "sharqia",
+        "count": 5,
+        "parent": 0
+      },
+      "shorouk": {
+        "term_id": 99,
+        "name": "الشروق",
+        "slug": "shorouk",
+        "count": 10,
+        "parent": 0
+      },
+      "sheikh-zayed": {
+        "term_id": 87,
+        "name": "الشيخ زايد",
+        "slug": "sheikh-zayed",
+        "count": 14,
+        "parent": 0
+      },
+      "new-capital": {
+        "term_id": 91,
+        "name": "العاصمة الإدارية الجديدة",
+        "slug": "new-capital",
+        "count": 12,
+        "parent": 0
+      },
+      "obour": {
+        "term_id": 36,
+        "name": "العبور",
+        "slug": "obour",
+        "count": 10,
+        "parent": 0
+      },
+      "new-alamein": {
+        "term_id": 17,
+        "name": "العلمين الجديدة",
+        "slug": "new-alamein",
+        "count": 5,
+        "parent": 0
+      },
+      "ain-sokhna": {
+        "term_id": 218,
+        "name": "العين السخنة",
+        "slug": "ain-sokhna",
+        "count": 5,
+        "parent": 0
+      },
+      "gharbia": {
+        "term_id": 893,
+        "name": "الغربية",
+        "slug": "gharbia",
+        "count": 10,
+        "parent": 0
+      },
+      "hurghada-red-sea": {
+        "term_id": 217,
+        "name": "الغردقة والبحر الأحمر",
+        "slug": "hurghada-red-sea",
+        "count": 5,
+        "parent": 0
+      },
+      "cairo": {
+        "term_id": 873,
+        "name": "القاهرة",
+        "slug": "cairo",
+        "count": 25,
+        "parent": 0
+      },
+      "qalyubia": {
+        "term_id": 877,
+        "name": "القليوبية",
+        "slug": "qalyubia",
+        "count": 10,
+        "parent": 0
+      },
+      "mahalla": {
+        "term_id": 64,
+        "name": "المحلة الكبرى",
+        "slug": "mahalla",
+        "count": 10,
+        "parent": 0
+      },
+      "maadi": {
+        "term_id": 101,
+        "name": "المعادي",
+        "slug": "maadi",
+        "count": 10,
+        "parent": 0
+      },
+      "mokattam": {
+        "term_id": 34,
+        "name": "المقطم",
+        "slug": "mokattam",
+        "count": 10,
+        "parent": 0
+      },
+      "mansoura": {
+        "term_id": 44,
+        "name": "المنصورة",
+        "slug": "mansoura",
+        "count": 10,
+        "parent": 0
+      },
+      "new-mansoura": {
+        "term_id": 46,
+        "name": "المنصورة الجديدة",
+        "slug": "new-mansoura",
+        "count": 10,
+        "parent": 0
+      },
+      "minya": {
+        "term_id": 74,
+        "name": "المنيا",
+        "slug": "minya",
+        "count": 10,
+        "parent": 0
+      },
+      "badr": {
+        "term_id": 38,
+        "name": "بدر",
+        "slug": "badr",
+        "count": 10,
+        "parent": 0
+      },
+      "new-borg-el-arab": {
+        "term_id": 52,
+        "name": "برج العرب الجديدة",
+        "slug": "new-borg-el-arab",
+        "count": 10,
+        "parent": 0
+      },
+      "banha": {
+        "term_id": 62,
+        "name": "بنها",
+        "slug": "banha",
+        "count": 10,
+        "parent": 0
+      },
+      "beni-suef": {
+        "term_id": 72,
+        "name": "بني سويف",
+        "slug": "beni-suef",
+        "count": 10,
+        "parent": 0
+      },
+      "port-said": {
+        "term_id": 68,
+        "name": "بورسعيد",
+        "slug": "port-said",
+        "count": 10,
+        "parent": 0
+      },
+      "hadayek-october": {
+        "term_id": 42,
+        "name": "حدائق أكتوبر",
+        "slug": "hadayek-october",
+        "count": 10,
+        "parent": 0
+      },
+      "damietta": {
+        "term_id": 58,
+        "name": "دمياط",
+        "slug": "damietta",
+        "count": 15,
+        "parent": 0
+      },
+      "new-damietta": {
+        "term_id": 48,
+        "name": "دمياط الجديدة",
+        "slug": "new-damietta",
+        "count": 10,
+        "parent": 0
+      },
+      "egypt": {
+        "term_id": 19,
+        "name": "رأس الحكمة",
+        "slug": "egypt",
+        "count": 0,
+        "parent": 0
+      },
+      "egypt-en": {
+        "term_id": 127,
+        "name": "رأس الحكمة",
+        "slug": "egypt-en",
+        "count": 0,
+        "parent": 0
+      },
+      "ras-el-hekma": {
+        "term_id": 216,
+        "name": "رأس الحكمة",
+        "slug": "ras-el-hekma",
+        "count": 5,
+        "parent": 0
+      },
+      "smouha": {
+        "term_id": 50,
+        "name": "سموحة",
+        "slug": "smouha",
+        "count": 10,
+        "parent": 0
+      },
+      "sohag": {
+        "term_id": 78,
+        "name": "سوهاج",
+        "slug": "sohag",
+        "count": 10,
+        "parent": 0
+      },
+      "tanta": {
+        "term_id": 54,
+        "name": "طنطا",
+        "slug": "tanta",
+        "count": 10,
+        "parent": 0
+      },
+      "qena": {
+        "term_id": 80,
+        "name": "قنا",
+        "slug": "qena",
+        "count": 10,
+        "parent": 0
+      },
+      "kafr-el-sheikh": {
+        "term_id": 60,
+        "name": "كفر الشيخ",
+        "slug": "kafr-el-sheikh",
+        "count": 10,
+        "parent": 0
+      },
+      "nasr-city": {
+        "term_id": 32,
+        "name": "مدينة نصر",
+        "slug": "nasr-city",
+        "count": 10,
+        "parent": 0
+      },
+      "madinaty": {
+        "term_id": 93,
+        "name": "مدينتي",
+        "slug": "madinaty",
+        "count": 12,
+        "parent": 0
+      },
+      "mostakbal-city": {
+        "term_id": 97,
+        "name": "مستقبل سيتي",
+        "slug": "mostakbal-city",
+        "count": 10,
+        "parent": 0
+      },
+      "egypt-nationwide": {
+        "term_id": 1202,
+        "name": "مصر",
+        "slug": "egypt-nationwide",
+        "count": 0,
+        "parent": 0
+      },
+      "heliopolis": {
+        "term_id": 103,
+        "name": "مصر الجديدة",
+        "slug": "heliopolis",
+        "count": 10,
+        "parent": 0
+      },
+      "matrouh": {
+        "term_id": 865,
+        "name": "مطروح",
+        "slug": "matrouh",
+        "count": 10,
+        "parent": 0
+      },
+      "matrouh-beheira": {
+        "term_id": 861,
+        "name": "مطروح والبحيرة",
+        "slug": "matrouh-beheira",
+        "count": 5,
+        "parent": 0
+      }
+    }
+  }
+}

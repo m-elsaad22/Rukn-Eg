@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+dist/bind-state.lock
+dist/egypt-new-posts.json
